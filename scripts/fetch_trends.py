@@ -24,6 +24,12 @@ TREND_RSS_URLS = [
     "https://trends.google.com/trending/rss?geo=SG"
 ]
 
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+def now_kst() -> datetime.datetime:
+    """Return current datetime in KST (UTC+9)."""
+    return datetime.datetime.now(KST)
+
 NS = {
     'ht': 'https://trends.google.com/trending/rss',
     'atom': 'http://www.w3.org/2005/Atom'
@@ -117,7 +123,8 @@ def extract_top_100_trends() -> List[Dict[str, Any]]:
     return trends[:100]
 
 def generate_markdown_post(today_str: str, trends: List[Dict[str, Any]]) -> str:
-    post_date_formatted = datetime.datetime.now().strftime("%Y년 %m월 %d일")
+    current_kst = now_kst()
+    post_date_formatted = current_kst.strftime("%Y년 %m월 %d일")
     
     md_content = f"""---
 layout: post
@@ -157,7 +164,7 @@ tags: [GoogleTrends, IssueSummary, Top100]
             news_summary_single = news_summary_single[:117] + "..."
         md_content += f"| {item['rank']} | **{item['title']}** | {item['traffic']} | {news_summary_single} |\n"
 
-    md_content += f"\n\n---\n*데이터 수집 일시: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')} (KST)*\n"
+    md_content += f"\n\n---\n*데이터 수집 일시: {current_kst.strftime('%Y-%m-%d %H:%M:%S')} (KST)*\n"
     return md_content
 
 def update_readme():
@@ -211,16 +218,19 @@ def main():
     os.makedirs("_posts", exist_ok=True)
     os.makedirs("data/history", exist_ok=True)
 
-    today_str = datetime.datetime.now().strftime("%Y-%m-%d")
+    current_kst = now_kst()
+    today_str = current_kst.strftime("%Y-%m-%d")
     print(f"Fetching Google Trends RSS data for {today_str}...")
     
     trends = extract_top_100_trends()
     print(f"Fetched {len(trends)} trend items.")
+    if not trends:
+        raise RuntimeError("No trend items fetched from any RSS feed; aborting to preserve existing data.")
 
     # Save trends.json for Web UI (latest)
     data_payload = {
         "date": today_str,
-        "updated_at": datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
+        "updated_at": current_kst.strftime("%Y-%m-%d %H:%M:%S"),
         "count": len(trends),
         "trends": trends
     }

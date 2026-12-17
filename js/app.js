@@ -158,8 +158,8 @@ document.addEventListener('DOMContentLoaded', () => {
       .then(data => {
         allTrends = data.trends || [];
         
-        // Update displayed dates
-        const dateObj = data.date ? new Date(data.date) : new Date();
+        // Update displayed dates (parse YYYY-MM-DD as local date to avoid UTC off-by-one)
+        const dateObj = data.date ? new Date(`${data.date}T00:00:00`) : new Date();
         const dateStrShort = `${dateObj.getFullYear()}.${String(dateObj.getMonth() + 1).padStart(2, '0')}.${String(dateObj.getDate()).padStart(2, '0')}`;
         const weekdays = ['일', '월', '화', '수', '목', '금', '토'];
         const dateStrFull = `${dateObj.getFullYear()}년 ${dateObj.getMonth() + 1}월 ${dateObj.getDate()}일 (${weekdays[dateObj.getDay()]})`;
