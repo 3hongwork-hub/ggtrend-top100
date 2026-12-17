@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 07:59:12",
+  "updated_at": "2026-12-18 08:00:03",
   "count": 100,
   "trends": [
     {
@@ -203,13 +203,13 @@
     {
       "title": "마이크론 주가",
       "traffic": "1000+",
-      "summary": "• 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)\n• 마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"\n• '반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+      "summary": "• '메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까\n• 마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"\n• 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
       "news": [
         {
-          "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
+          "title": "'메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까",
           "snippet": "",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450214",
-          "source": "연합인포맥스"
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257",
+          "source": "이데일리"
         },
         {
           "title": "마이크론 매출 366%↑ 역대 최대…\"내년 HBM 완판\"",
@@ -218,13 +218,13 @@
           "source": "연합뉴스"
         },
         {
-          "title": "'반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'",
+          "title": "마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)",
           "snippet": "",
-          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html",
-          "source": "MBC 뉴스"
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450214",
+          "source": "연합인포맥스"
         }
       ],
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTocGUpdhtLmDIK7AYKDXbCBhJT9wBfIXPQECUaLyVq2d3b6dn3AcNxfI-eGc",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30",
       "rank": 9
     },
     {
@@ -284,7 +284,7 @@
     {
       "title": "secret wars release date",
       "traffic": "200+",
-      "summary": "• Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start\n• Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming\n• 'Avengers: Secret Wars' Gets Big Production Update Just 4 Days Before 'Doomsday' Releases",
+      "summary": "• Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start\n• Kevin Feige says Marvel filmed some of Avengers: Secret Wars at the same time as Doomsday\n• Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
       "news": [
         {
           "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
@@ -293,16 +293,16 @@
           "source": "Hypebeast"
         },
         {
+          "title": "Kevin Feige says Marvel filmed some of Avengers: Secret Wars at the same time as Doomsday",
+          "snippet": "",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-says-marvel-filmed-115517854.html",
+          "source": "Yahoo"
+        },
+        {
           "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
           "snippet": "",
           "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
           "source": "Collider"
-        },
-        {
-          "title": "'Avengers: Secret Wars' Gets Big Production Update Just 4 Days Before 'Doomsday' Releases",
-          "snippet": "",
-          "url": "https://movieweb.com/avengers-secret-wars-filming-start-date-update/",
-          "source": "MovieWeb"
         }
       ],
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgHN8jDhGt6n9vmtFAunYPjE_CH5kcVqarP9LHMfN10uhTbLCCJcAAaUvYbwk",
@@ -473,19 +473,19 @@
     {
       "title": "chargers schedule",
       "traffic": "500+",
-      "summary": "• Chargers star safety Derwin James activated from IR\n• Chargers activate S Derwin James before Thursday’s game vs. 49ers\n• Derwin James Jr. Activated from IR",
+      "summary": "• Chargers activate S Derwin James before Thursday’s game vs. 49ers\n• Chargers star safety Derwin James activated from IR\n• Derwin James Jr. Activated from IR",
       "news": [
-        {
-          "title": "Chargers star safety Derwin James activated from IR",
-          "snippet": "",
-          "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
-          "source": "ESPN"
-        },
         {
           "title": "Chargers activate S Derwin James before Thursday’s game vs. 49ers",
           "snippet": "",
           "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers",
           "source": "NBC Sports"
+        },
+        {
+          "title": "Chargers star safety Derwin James activated from IR",
+          "snippet": "",
+          "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir",
+          "source": "ESPN"
         },
         {
           "title": "Derwin James Jr. Activated from IR",
@@ -494,7 +494,7 @@
           "source": "Fantasy Footballers Podcast"
         }
       ],
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRObvq9L-mwEVqd1Ly2SC9iOKIO7AIwv5-fKxC8NPq9-eEabTM6-_xEi2Ay2v8",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTABqssxqi3wjS7MJjGG3fKoALwafXE8-A7thpwLE2Edw7phkGw6_5atERp0Mw",
       "rank": 19
     },
     {
@@ -527,28 +527,28 @@
     {
       "title": "池田浩二",
       "traffic": "100+",
-      "summary": "• 【ボートレース】定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村ＧＰ（スポーツ報知）\n• 【大村ボート SGグランプリ】本間正則の“超イイ値”は白井英治（スポニチアネックス）\n• 毒島誠がＴＲ２ｎｄ６号艇４着発進「すこぶる回転が合っていなかった」抽選は４号艇～大村ＧＰ",
+      "summary": "• 【ボートレース】峰竜太がＴＲ２ｎｄ逃げ切り発進！抽選は２号艇「結局運だけど、それに負けないくらいの自分の中の気迫を感じる」～大村ＧＰ（スポーツ報知）\n• 定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村ＧＰ\n• 【SGグランプリ】TR2nd1回戦を逃げ快勝、山田康二「近況の勢いなら僕が一番」／大村ボートレース",
       "news": [
         {
-          "title": "【ボートレース】定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村ＧＰ（スポーツ報知）",
+          "title": "【ボートレース】峰竜太がＴＲ２ｎｄ逃げ切り発進！抽選は２号艇「結局運だけど、それに負けないくらいの自分の中の気迫を感じる」～大村ＧＰ（スポーツ報知）",
           "snippet": "",
-          "url": "https://news.yahoo.co.jp/articles/5ab398e89cb78f79396fdcda01a7368be9519fc4",
+          "url": "https://news.yahoo.co.jp/articles/94986f11fe3c611723f79f119265794018cb7907",
           "source": "Yahoo!ニュース"
         },
         {
-          "title": "【大村ボート SGグランプリ】本間正則の“超イイ値”は白井英治（スポニチアネックス）",
+          "title": "定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村ＧＰ",
           "snippet": "",
-          "url": "https://news.yahoo.co.jp/articles/0d7ee67eb60a95618b7bcc51a149d66e14ccca1a",
-          "source": "Yahoo!ニュース"
-        },
-        {
-          "title": "毒島誠がＴＲ２ｎｄ６号艇４着発進「すこぶる回転が合っていなかった」抽選は４号艇～大村ＧＰ",
-          "snippet": "",
-          "url": "https://boatnavi.hochi.co.jp/articles/20261218-OHT1T51001.html",
+          "url": "https://boatnavi.hochi.co.jp/articles/20261218-OHT1T51002.html",
           "source": "ボートナビ報知"
+        },
+        {
+          "title": "【SGグランプリ】TR2nd1回戦を逃げ快勝、山田康二「近況の勢いなら僕が一番」／大村ボートレース",
+          "snippet": "",
+          "url": "https://www.sanspo.com/race/article/general/20261218-GMY4YVHDXRLI3KWEDB2NJMDS4U/",
+          "source": "サンスポ"
         }
       ],
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRKIxqQyXt_Ak3QWhVtiGwGr7dFTvVbrEBmrMj3V7dGQ5ZSTOEB9K1xi2xvXk",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ_XMD5Q8iCtIFFdQfbwaw_JYqeMxCQDmeWyfyuQosHFADTWGacO07UDvNJEUI",
       "rank": 21
     },
     {
@@ -797,7 +797,7 @@
     {
       "title": "is there a post credit scene in doomsday",
       "traffic": "500+",
-      "summary": "• What Is Infinity Vision? Why You Should Double-Check Your ‘Avengers: Doomsday’ Tickets\n• How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer\n• 'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+      "summary": "• What Is Infinity Vision? Why You Should Double-Check Your ‘Avengers: Doomsday’ Tickets\n• How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer\n• Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
       "news": [
         {
           "title": "What Is Infinity Vision? Why You Should Double-Check Your ‘Avengers: Doomsday’ Tickets",
@@ -812,10 +812,10 @@
           "source": "BGR"
         },
         {
-          "title": "'Avengers: Doomsday' Post-Credits Scene Officially Sets Up 'Avengers: Secret Wars'",
+          "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
           "snippet": "",
-          "url": "https://www.polygon.com/avengers-doomsday-post-credits-scene-avengers-secret-wars/",
-          "source": "Polygon.com"
+          "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+          "source": "IndieWire"
         }
       ],
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgOoiHQHqdu_L4gdr7HbHMw286g5buRh5HvrIkozrCrhCxW2XfmX0SHlmdbTI",
@@ -1040,7 +1040,7 @@
     {
       "title": "phil jagielka",
       "traffic": "200+",
-      "summary": "• Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder\n• Everton player tipped to leave amid Chelsea links\n• Everton's Harrison Armstrong backed to sign for one of world's richest clubs with expected wage hike",
+      "summary": "• Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder\n• Everton Weigh Harrison Armstrong Future Amid Chelsea Interest\n• Everton player tipped to leave amid Chelsea links",
       "news": [
         {
           "title": "Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder",
@@ -1049,16 +1049,16 @@
           "source": "Goodison News"
         },
         {
+          "title": "Everton Weigh Harrison Armstrong Future Amid Chelsea Interest",
+          "snippet": "",
+          "url": "https://beritajejaring.co.id/en/everton-armstrong-chelsea-transfer-interest",
+          "source": "BeritaJejaring.co.id"
+        },
+        {
           "title": "Everton player tipped to leave amid Chelsea links",
           "snippet": "",
           "url": "https://readeverton.com/everton-player-tipped-to-leave-amid-chelsea-links/",
           "source": "Read Everton"
-        },
-        {
-          "title": "Everton's Harrison Armstrong backed to sign for one of world's richest clubs with expected wage hike",
-          "snippet": "",
-          "url": "https://www.goodisonnews.com/transfers/evertons-harrison-armstrong-backed-to-sign-for-one-of-worlds-richest-clubs-with-expected-wage-hike",
-          "source": "Goodison News"
         }
       ],
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRaLemhHQExtvKzcMHgfDG_pSkFHjg8i4th_FcSqUs7w4zqm37m_E5yNpSEYS8",
@@ -1283,7 +1283,7 @@
     {
       "title": "nasdaq today",
       "traffic": "200+",
-      "summary": "• Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound\n• Tech Futures Fall On Micron After Nvidia Leads Another Big Rally\n• Wall St set to rise at open as chip rally rolls on; Lutnick Nvidia testimony awaited",
+      "summary": "• Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound\n• Tech Futures Fall On Micron After Nvidia Leads Another Big Rally\n• S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
       "news": [
         {
           "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound",
@@ -1298,10 +1298,10 @@
           "source": "Investor's Business Daily"
         },
         {
-          "title": "Wall St set to rise at open as chip rally rolls on; Lutnick Nvidia testimony awaited",
+          "title": "S&P 500 leaps 3% toward one of Wall Street’s best days of the year as Nvidia, other AI stocks jump",
           "snippet": "",
-          "url": "https://ca.finance.yahoo.com/news/wall-st-set-rise-open-135625009.html",
-          "source": "Yahoo! Finance Canada"
+          "url": "https://www.bnnbloomberg.ca/markets/2026/12/17/us-futures-poised-to-extend-rally-after-wall-street-posts-its-best-day-in-weeks/",
+          "source": "BNN Bloomberg"
         }
       ],
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMKctOkSb0zTH-KQnCHEkjCPl-Bwx0JVldOe-2OIcXg4vdbyJondfWWxJtAZo",
@@ -1364,7 +1364,7 @@
     {
       "title": "vladimir putin",
       "traffic": "100+",
-      "summary": "• Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses\n• Russian Offensive Campaign Assessment, December 10, 2026\n• Putin Orders Military Infrastructure Expansion Near NATO Borders",
+      "summary": "• Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses\n• Putin Orders Military Infrastructure Expansion Near NATO Borders\n• Russian Offensive Campaign Assessment, December 10, 2026",
       "news": [
         {
           "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
@@ -1373,16 +1373,16 @@
           "source": "BBC"
         },
         {
-          "title": "Russian Offensive Campaign Assessment, December 10, 2026",
-          "snippet": "",
-          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-10-2026/",
-          "source": "Institute for the Study of War"
-        },
-        {
           "title": "Putin Orders Military Infrastructure Expansion Near NATO Borders",
           "snippet": "",
           "url": "https://www.themoscowtimes.com/2026/12/17/putin-orders-military-infrastructure-expansion-near-nato-borders-a812558",
           "source": "The Moscow Times"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 10, 2026",
+          "snippet": "",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-10-2026/",
+          "source": "Institute for the Study of War"
         }
       ],
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLud0mR3i_8qHTw5hg7Qorpyq-ePzVqjUS__UW2ev1oitz3da9Lo46DjShFf4",
@@ -1445,7 +1445,7 @@
     {
       "title": "bonds cyberattack live updates",
       "traffic": "500+",
-      "summary": "• Businesses roll back working from home to combat massive cyber threat\n• Behind Australia's cyber attacks, a hidden battle is playing out\n• Australia cyberattack live updates: Bonds caught in latest breach as WFH efforts are hampered",
+      "summary": "• Businesses roll back working from home to combat massive cyber threat\n• Australia cyberattack live updates: Bonds caught in latest breach as WFH efforts are hampered\n• Behind Australia's cyber attacks, a hidden battle is playing out",
       "news": [
         {
           "title": "Businesses roll back working from home to combat massive cyber threat",
@@ -1454,16 +1454,16 @@
           "source": "AFR"
         },
         {
-          "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
-          "snippet": "",
-          "url": "https://www.sbs.com.au/news/article/australia-cyber-attacks-spy-agencies-offensive-operations/fr3su02yz",
-          "source": "SBS"
-        },
-        {
           "title": "Australia cyberattack live updates: Bonds caught in latest breach as WFH efforts are hampered",
           "snippet": "",
           "url": "https://www.nine.com.au/australia-news/live-updates-woolworths-cyberattacks-cyber-crisis-continues-20261218-p61ng3.html",
           "source": "Nine.com.au"
+        },
+        {
+          "title": "Behind Australia's cyber attacks, a hidden battle is playing out",
+          "snippet": "",
+          "url": "https://www.sbs.com.au/news/article/australia-cyber-attacks-spy-agencies-offensive-operations/fr3su02yz",
+          "source": "SBS"
         }
       ],
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRgX-ADQsYJl3bzultnA438hV-g9_y-0tcdajLMzM2_AFmAfRD7lzuEFNU4xpg",
@@ -1472,7 +1472,7 @@
     {
       "title": "carabao cup draw",
       "traffic": "200+",
-      "summary": "• Carabao Cup semifinal draw: When is it, how to watch?\n• Carabao Cup draw: Man City to face Everton, Liverpool play Crystal Palace\n• Liverpool learns Carabao Cup semi-final fate as Andoni Iraola eyes trophy history",
+      "summary": "• Carabao Cup semifinal draw: When is it, how to watch?\n• Carabao Cup semi-final draw: Everton handed holders Man City test as Liverpool face Crystal Palace\n• League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
       "news": [
         {
           "title": "Carabao Cup semifinal draw: When is it, how to watch?",
@@ -1481,16 +1481,16 @@
           "source": "ESPN"
         },
         {
-          "title": "Carabao Cup draw: Man City to face Everton, Liverpool play Crystal Palace",
+          "title": "Carabao Cup semi-final draw: Everton handed holders Man City test as Liverpool face Crystal Palace",
           "snippet": "",
-          "url": "https://www.bbc.com/sport/football/articles/cklyeeld5eg3o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "source": "BBC"
+          "url": "https://www.goal.com/en-au/news/carabao-cup-semi-final-draw-everton-handed-holders-man-city-test-liverpool-face-crystal-palace/blt2b442453078d6cbe",
+          "source": "Goal.com"
         },
         {
-          "title": "Liverpool learns Carabao Cup semi-final fate as Andoni Iraola eyes trophy history",
+          "title": "League Cup Predictions: Opta Supercomputer Projections Ahead of 2026-27 Quarter-Finals",
           "snippet": "",
-          "url": "https://www.liverpool.com/liverpool-fc-news/features/carabao-cup-semi-final-draw-35071948",
-          "source": "Liverpool.com"
+          "url": "https://theanalyst.com/articles/league-cup-predictions-2026-27-quarter-finals-opta-supercomputer",
+          "source": "Opta Analyst"
         }
       ],
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQQG-mrg7C9jN8Bjxs9BJCiyP8R7Q2PE3rm7sik_XLVIRWzz-EVTM7uCSyDnEI",
@@ -1553,8 +1553,14 @@
     {
       "title": "benfica vs tondela",
       "traffic": "100+",
-      "summary": "• Benfica 0 - 1 Tondela | Está inaugurado o marcador\n• Em direto/ Tondela-Benfica. Marco Silva volta à revolução e deixa apenas Circati no onze\n• Em direto: ouça aqui o Relato TSF do Benfica-Tondela. Veja o golo e o penálti defendido",
+      "summary": "• Os suspeitos do costume: o golo da reviravolta do Benfica (vídeo)\n• Benfica 0 - 1 Tondela | Está inaugurado o marcador\n• Em direto/ Tondela-Benfica. Marco Silva volta à revolução e deixa apenas Circati no onze",
       "news": [
+        {
+          "title": "Os suspeitos do costume: o golo da reviravolta do Benfica (vídeo)",
+          "snippet": "",
+          "url": "https://www.abola.pt/noticias/os-suspeitos-do-costume-o-golo-da-reviravolta-do-benfica-video-2026121722230215992",
+          "source": "A Bola"
+        },
         {
           "title": "Benfica 0 - 1 Tondela | Está inaugurado o marcador",
           "snippet": "",
@@ -1566,15 +1572,9 @@
           "snippet": "",
           "url": "https://observador.pt/liveblogs/tondela-benfica-aguias-reencontram-beiroes-no-terceiro-jogo-consecutivo-em-casa/",
           "source": "Observador"
-        },
-        {
-          "title": "Em direto: ouça aqui o Relato TSF do Benfica-Tondela. Veja o golo e o penálti defendido",
-          "snippet": "",
-          "url": "https://www.tsf.pt/desporto/artigo/em-direto-ouca-aqui-o-relato-tsf-do-benfica-tondela/18160096",
-          "source": "TSF"
         }
       ],
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQDcXMTGF4nd_hGTQ3YQ9o7EVOZubrnoKqU-SQRIPvbUJo5cetCPbn43UYjNIg",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgzgRb6fgT0v8JFh-tp-FdBMPh0LRsVltxta161lQ2z0i-1fMk1QjtHwo9dTQ",
       "rank": 59
     },
     {
@@ -2201,7 +2201,7 @@
     {
       "title": "botafogo x corinthians",
       "traffic": "200+",
-      "summary": "• Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027\n• Corinthians visita Botafogo para manter boa fase e se aproximar da Copa Super 8; saiba tudo\n• Assistir a Ao Vivo | Botafogo x Corinthians (Xsports)",
+      "summary": "• Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027\n• Assistir a Ao Vivo | Botafogo x Corinthians (Xsports)\n• Corinthians visita o Botafogo em busca de vaga na Super 8",
       "news": [
         {
           "title": "Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027",
@@ -2210,16 +2210,16 @@
           "source": "Olimpíada Todo Dia"
         },
         {
-          "title": "Corinthians visita Botafogo para manter boa fase e se aproximar da Copa Super 8; saiba tudo",
-          "snippet": "",
-          "url": "https://www.meutimao.com.br/noticias-do-corinthians/546191/corinthians-visita-botafogo-para-manter-boa-fase-e-se-aproximar-da-copa-super-8-saiba-tudo",
-          "source": "Meu Timão"
-        },
-        {
           "title": "Assistir a Ao Vivo | Botafogo x Corinthians (Xsports)",
           "snippet": "",
           "url": "https://www.disneyplus.com/pt-br/browse/entity-d469034b-dc76-4c12-b046-349961c88dd0",
           "source": "Disney+"
+        },
+        {
+          "title": "Corinthians visita o Botafogo em busca de vaga na Super 8",
+          "snippet": "",
+          "url": "https://www.vavel.com/br/futebol/2026/12/17/corinthians/1284229-corinthians-visita-o-botafogo-em-busca-de-vaga-na-super-8.html",
+          "source": "VAVEL.com"
         }
       ],
       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLADiV2pXyD6uvj4u663za5e_qvEcf-IJH_rD7DbfChVZaRyG-cpw4hbvbHv4",
@@ -2228,7 +2228,7 @@
     {
       "title": "cruzeiro vitinho",
       "traffic": "200+",
-      "summary": "• Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais\n• Dracena elogia interesse do Palmeiras em Danilo e Vitinho, do Botafogo\n• Vitinho desperta interesse de clubes brasileiros, e Botafogo aguarda propostas",
+      "summary": "• Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais\n• Vitinho desperta interesse de clubes brasileiros, e Botafogo aguarda propostas\n• Dracena elogia interesse do Palmeiras em Danilo e Vitinho, do Botafogo",
       "news": [
         {
           "title": "Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais",
@@ -2237,16 +2237,16 @@
           "source": "UOL"
         },
         {
-          "title": "Dracena elogia interesse do Palmeiras em Danilo e Vitinho, do Botafogo",
-          "snippet": "",
-          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/dracena-elogia-interesse-do-palmeiras-em-danilo-e-vitinho-do-botafogo",
-          "source": "Band"
-        },
-        {
           "title": "Vitinho desperta interesse de clubes brasileiros, e Botafogo aguarda propostas",
           "snippet": "",
           "url": "https://ge.globo.com/futebol/times/botafogo/noticia/2026/12/15/vitinho-desperta-interesse-de-clubes-brasileiros-e-botafogo-aguarda-propostas.ghtml",
           "source": "ge"
+        },
+        {
+          "title": "Dracena elogia interesse do Palmeiras em Danilo e Vitinho, do Botafogo",
+          "snippet": "",
+          "url": "https://www.band.com.br/esportes/futebol/times/palmeiras/dracena-elogia-interesse-do-palmeiras-em-danilo-e-vitinho-do-botafogo",
+          "source": "Band"
         }
       ],
       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTW0IzkkYUrSK-RBUIXDLXKsIZmE8L72dr4KZLsie1383oH7gW7RZuPrPt9ldk",
@@ -2255,7 +2255,7 @@
     {
       "title": "união corinthians x são josé",
       "traffic": "200+",
-      "summary": "• Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB\n• São José Basketball encara dois desafios fora de casa pelo NBB\n• Ceisc União Corinthians recebe o São José em busca de uma vitória no NBB 2026/2027",
+      "summary": "• Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB\n• Ceisc União Corinthians recebe o São José em busca de uma vitória no NBB 2026/2027\n• São José Basketball encara dois desafios fora de casa pelo NBB",
       "news": [
         {
           "title": "Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB",
@@ -2264,16 +2264,16 @@
           "source": "ge"
         },
         {
-          "title": "São José Basketball encara dois desafios fora de casa pelo NBB",
-          "snippet": "",
-          "url": "https://www.meon.com.br/noticias/meon/esporte/sao-jose-basketball-encara-dois-desafios-fora-de-casa-pelo-nbb",
-          "source": "MEON"
-        },
-        {
           "title": "Ceisc União Corinthians recebe o São José em busca de uma vitória no NBB 2026/2027",
           "snippet": "",
           "url": "https://www.gaz.com.br/ceisc-uniao-corinthians-recebe-o-sao-jose-em-busca-de-uma-vitoria-no-nbb-2026-2027/",
           "source": "GAZ"
+        },
+        {
+          "title": "São José Basketball encara dois desafios fora de casa pelo NBB",
+          "snippet": "",
+          "url": "https://www.meon.com.br/noticias/meon/esporte/sao-jose-basketball-encara-dois-desafios-fora-de-casa-pelo-nbb",
+          "source": "MEON"
         }
       ],
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRSloY_eEQH9Xei6u-hp2dKrjGgdQv4bzz4-YESmf780MZ4AW-t-Go11m5qBmg",
@@ -2416,19 +2416,11 @@
     },
     {
       "title": "補貼",
-      "traffic": "200+",
+      "traffic": "500+",
       "summary": "'補貼' 검색 급증 이슈입니다.",
       "news": [],
       "image": "",
       "rank": 91
-    },
-    {
-      "title": "00918",
-      "traffic": "100+",
-      "summary": "'00918' 검색 급증 이슈입니다.",
-      "news": [],
-      "image": "",
-      "rank": 92
     },
     {
       "title": "aaoi",
@@ -2455,6 +2447,14 @@
         }
       ],
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQgAehU8mIz352V5f0VDILRw4EEz2-3bKnsIDve9iaOroTugS38rGGisBxZ-p0",
+      "rank": 92
+    },
+    {
+      "title": "00918",
+      "traffic": "100+",
+      "summary": "'00918' 검색 급증 이슈입니다.",
+      "news": [],
+      "image": "",
       "rank": 93
     },
     {
@@ -2464,6 +2464,14 @@
       "news": [],
       "image": "",
       "rank": 94
+    },
+    {
+      "title": "美股盤後",
+      "traffic": "100+",
+      "summary": "'美股盤後' 검색 급증 이슈입니다.",
+      "news": [],
+      "image": "",
+      "rank": 95
     },
     {
       "title": "國巨",
@@ -2490,34 +2498,15 @@
         }
       ],
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSG1LhZZ7J43bpQPq8gKW7Ngyld6x38lnrt1QFZ42IHqtCJovbgveKhXVDdd7M",
-      "rank": 95
+      "rank": 96
     },
     {
-      "title": "退休金",
-      "traffic": "200+",
-      "summary": "• 2027友善育兒新制元旦上路！HR必看的5大合規檢核：產假14週、育兒假60日與企業補助全解析\n• 2026失業有什麼補助？「10筆錢」別忘記領！自願離職、中高齡都有錢拿， 申請方式條件一次看\n• 2027勞保新制元旦上路！投保級距縮至10級、費率升至13% 輸入月薪秒算增額| 產業綜合| 產經",
-      "news": [
-        {
-          "title": "2027友善育兒新制元旦上路！HR必看的5大合規檢核：產假14週、育兒假60日與企業補助全解析",
-          "snippet": "",
-          "url": "https://blog.104.com.tw/2027-parental-leave-new-rules-hr-compliance-checklist/",
-          "source": "104職場力"
-        },
-        {
-          "title": "2026失業有什麼補助？「10筆錢」別忘記領！自願離職、中高齡都有錢拿， 申請方式條件一次看",
-          "snippet": "",
-          "url": "https://www.storm.mg/lifestyle/11191771",
-          "source": "風傳媒"
-        },
-        {
-          "title": "2027勞保新制元旦上路！投保級距縮至10級、費率升至13% 輸入月薪秒算增額| 產業綜合| 產經",
-          "snippet": "",
-          "url": "https://udn.com/news/story/7241/9941035",
-          "source": "UDN"
-        }
-      ],
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSquQL2a90duSfa1VoHDDoXsVd21cmSUab_WnALzA9ecJaZW5KotJh0NSnEdJw",
-      "rank": 96
+      "title": "群創光電",
+      "traffic": "100+",
+      "summary": "'群創光電' 검색 급증 이슈입니다.",
+      "news": [],
+      "image": "",
+      "rank": 97
     },
     {
       "title": "amd",
@@ -2544,39 +2533,20 @@
         }
       ],
       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQr3o5ODijsw2acAqo69-aQ2XgEeJV-CANVFCCzs50hov7vBz3x7ruuZ5semZc",
-      "rank": 97
+      "rank": 98
     },
     {
-      "title": "消费 券",
+      "title": "退休金",
       "traffic": "500+",
-      "summary": "• 明11:00每人「400元消費券」開領！哪裡領、怎麼用、近600店速看 | 生活消費 | 生活\n• 等了14年，台灣本島最高媽祖像完工了！53.6公尺巨像矗立台中海岸\n• 消費券來了！現金「放大2倍」 12/18全台民眾都可領",
-      "news": [
-        {
-          "title": "明11:00每人「400元消費券」開領！哪裡領、怎麼用、近600店速看 | 生活消費 | 生活",
-          "snippet": "",
-          "url": "https://www.nownews.com/news/6901390",
-          "source": "NOWnews今日新聞"
-        },
-        {
-          "title": "等了14年，台灣本島最高媽祖像完工了！53.6公尺巨像矗立台中海岸",
-          "snippet": "",
-          "url": "https://tw.news.yahoo.com/%E7%AD%89%E4%BA%8614%E5%B9%B4%EF%BC%8C%E5%8F%B0%E7%81%A3%E6%9C%AC%E5%B3%B6%E6%9C%80%E9%AB%98%E5%AA%BD%E7%A5%96%E5%83%8F%E5%AE%8C%E5%B7%A5%E4%BA%86%EF%BC%81536%E5%85%AC%E5%B0%BA%E5%B7%A8%E5%83%8F%E7%9F%97%E7%AB%8B%E5%8F%B0%E4%B8%AD%E6%B5%B7%E5%B2%B8-050600363.html",
-          "source": "Yahoo新聞"
-        },
-        {
-          "title": "消費券來了！現金「放大2倍」 12/18全台民眾都可領",
-          "snippet": "",
-          "url": "https://news.tvbs.com.tw/life/4063744",
-          "source": "TVBS新聞"
-        }
-      ],
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMJwY1Jt4NrOmCp3yl3x9auLk-sFw44oPnnQwZVLTIVJEPWcehYWWEQN-1sB0",
-      "rank": 98
+      "summary": "'退休金' 검색 급증 이슈입니다.",
+      "news": [],
+      "image": "",
+      "rank": 99
     },
     {
       "title": "court",
       "traffic": "100+",
-      "summary": "• Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court\n• Nancie Givens pleads not guilty in Arkansas bar exam scandal\n• Justice Rhonda Wood resigning from Arkansas Supreme Court",
+      "summary": "• Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court\n• Second lawsuit filed challenging suspension of Arkansas attorneys in bar exam scandal\n• Arkansas Court Orders Suspension of 82 Law Licenses",
       "news": [
         {
           "title": "Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court",
@@ -2585,46 +2555,19 @@
           "source": "The Arkansas Democrat-Gazette"
         },
         {
-          "title": "Nancie Givens pleads not guilty in Arkansas bar exam scandal",
+          "title": "Second lawsuit filed challenging suspension of Arkansas attorneys in bar exam scandal",
           "snippet": "",
-          "url": "https://katv.com/news/local/former-arkansas-court-official-expected-to-plead-not-guilty-in-bar-exam-scandal",
-          "source": "KATV"
+          "url": "https://arkansasadvocate.com/2026/12/15/second-lawsuit-filed-challenging-suspension-of-arkansas-attorneys-in-bar-exam-scandal/",
+          "source": "Arkansas Advocate"
         },
         {
-          "title": "Justice Rhonda Wood resigning from Arkansas Supreme Court",
+          "title": "Arkansas Court Orders Suspension of 82 Law Licenses",
           "snippet": "",
-          "url": "https://arkansasadvocate.com/2026/12/16/justice-rhonda-wood-resigning-from-arkansas-supreme-court/",
-          "source": "Arkansas Advocate"
+          "url": "https://cwibc.co.id/en/arkansas-court-orders-suspension-of-82-law-licenses",
+          "source": "cwibc.co.id"
         }
       ],
       "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSgcsz7wUly-3zSZYU4wKklLPhB22ZuiqSE9e7-UC-R5PggjHKTb_KwwEOf7nQ",
-      "rank": 99
-    },
-    {
-      "title": "fraud",
-      "traffic": "100+",
-      "summary": "• EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry\n• EU graft busters ask Parliament to lift immunity of German, Spanish MEPs\n• Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
-      "news": [
-        {
-          "title": "EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry",
-          "snippet": "",
-          "url": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
-          "source": "The Guardian"
-        },
-        {
-          "title": "EU graft busters ask Parliament to lift immunity of German, Spanish MEPs",
-          "snippet": "",
-          "url": "https://www.straitstimes.com/world/europe/eu-graft-busters-ask-parliament-to-lift-immunity-of-german-spanish-meps",
-          "source": "The Straits Times"
-        },
-        {
-          "title": "Spanish police search headquarters of far-right Vox party over suspected EU funds fraud",
-          "snippet": "",
-          "url": "https://sg.news.yahoo.com/spanish-police-search-headquarters-far-164315419.html",
-          "source": "Yahoo News Singapore"
-        }
-      ],
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRV9G1Pkj-Q0ovIzOnCNg-remineNK5DMQNNQtA_N7I40tQtbKv_6pP5DmOXCE",
       "rank": 100
     }
   ]

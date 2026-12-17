@@ -144,18 +144,18 @@ tags: [GoogleTrends, IssueSummary, Top100]
 
 ### 9위: **마이크론 주가** (검색량: 1000+)
 
-![마이크론 주가](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTTocGUpdhtLmDIK7AYKDXbCBhJT9wBfIXPQECUaLyVq2d3b6dn3AcNxfI-eGc)
+![마이크론 주가](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30)
 
 **💡 이슈 요약**
 
-• 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)
+• '메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까
 • 마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판"
-• '반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'
+• 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)
 
 **📰 관련 뉴스**
-- [마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)](https://news.einfomax.co.kr/news/articleView.html?idxno=4450214) (연합인포맥스)
+- ['메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까](https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257) (이데일리)
 - [마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판"](https://www.yna.co.kr/view/AKR20261218016700009) (연합뉴스)
-- ['반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대'](https://imnews.imbc.com/replay/2026/nwtoday/article/10001482_37012.html) (MBC 뉴스)
+- [마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)](https://news.einfomax.co.kr/news/articleView.html?idxno=4450214) (연합인포맥스)
 
 ---
 
@@ -188,19 +188,19 @@ tags: [GoogleTrends, IssueSummary, Top100]
 | 6 | **경찰** | 200+ | • 충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그 • 서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입 • 강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰 |
 | 7 | **배추** | 1000+ | • 해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략 • 대만·캐나다 넘어 유럽으로…해남 배추, 프랑스 첫 수출 • 전남광주 해남산 배추, 프랑스 첫 수출…3.5t 선적 |
 | 8 | **경기도교육청 조원청사** | 200+ | • 경기도교육청, '드림 온 콘서트' 개최 • [위클리오늘] 경기 중·고생 500여 명, 스타와 진로 탐색 • 어깨동무 연예인 봉사단, 포항 이어 경기 청소년들의 꿈을 깨운다…‘드림 ON’ 진로 콘서트 개최 |
-| 9 | **마이크론 주가** | 1000+ | • 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) • 마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판" • '반도체 랠리' 뉴욕증시 급등‥마이크론 실적 '최대' |
+| 9 | **마이크론 주가** | 1000+ | • '메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까 • 마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판" • 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) |
 | 10 | **real ávila – реал мадрид** | 200+ | • «Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск • Моуриньо доверился Лунин... |
 | 11 | **martin expands seven kingdoms franchise** | 200+ | • George R. R. Martin Officially Expands the ‘A Knight of the Seven Kingdoms’ Universe • The best HBO show of 2026 is... |
-| 12 | **secret wars release date** | 200+ | • Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start • Marvel Boss Rev... |
+| 12 | **secret wars release date** | 200+ | • Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start • Kevin Feige say... |
 | 13 | **nasdaq composite** | 1000+ | • Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders • Buyers in the Nasdaq C... |
 | 14 | **sue walsh** | 200+ | • Carolina Mourns The Passing Of Tar Heel Legend Sue Walsh • UNC mourns loss of legendary swimmer Sue Walsh, an all-t... |
 | 15 | **49ers injury report** | 200+ | • Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC • 49ers Officially Rule Out Key Starter... |
 | 16 | **kaliningrad** | 200+ | • „Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten... |
 | 17 | **brock purdy stats** | 500+ | • Week 15 NFL MVP tracker: Brock Purdy's award to lose heading into final month of 2026 season • Josh Allen jumps, bu... |
 | 18 | **oreo** | 200+ | • Everyone's hating on the new OREO logo – but I kind of love it • New OREO Logo Leaks Before 2027 Rollout and the In... |
-| 19 | **chargers schedule** | 500+ | • Chargers star safety Derwin James activated from IR • Chargers activate S Derwin James before Thursday’s game vs. 4... |
+| 19 | **chargers schedule** | 500+ | • Chargers activate S Derwin James before Thursday’s game vs. 49ers • Chargers star safety Derwin James activated fro... |
 | 20 | **arkansas supreme court** | 200+ | • Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’ • Arkansas Supreme Court suspends chief justic... |
-| 21 | **池田浩二** | 100+ | • 【ボートレース】定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村ＧＰ（スポーツ報知） • 【大村ボート SGグランプリ】本間正則の“超イイ値”は白井英治（スポニチアネックス） • 毒島誠がＴＲ２ｎｄ６号艇... |
+| 21 | **池田浩二** | 100+ | • 【ボートレース】峰竜太がＴＲ２ｎｄ逃げ切り発進！抽選は２号艇「結局運だけど、それに負けないくらいの自分の中の気迫を感じる」～大村ＧＰ（スポーツ報知） • 定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村Ｇ... |
 | 22 | **渋滞情報** | 1000+ | • JR山陽線で列車に遅れ 線路内のくぼみで一時運転見合わせ 岡山・浅口市（KSB瀬戸内海放送） • 【交通情報】山陽新幹線 厚狭駅～小倉駅で運転見合わせ 新下関駅構内で架線に支障物 • 九州新幹線 平常運転（12月17日） |
 | 23 | **ado stranger than heaven** | 200+ | • 『STRANGER THAN HEAVEN』 セーブデータを製品版に引き継ぎ可能な体験版配信中！ Snoop Dogg、Tori Kelly、藤原聡（Official髭男dism）、Adoらが歌う メインテーマの配信もスタート •... |
 | 24 | **海遊館** | 200+ | • 「海遊館でラッコにはまった人に！」ブルーブルーエの『ラッコデザインのペンケース』がぬいぐるみみたいで癒される！しかも、2000円台（LIMO） • 浜学園流ニュースの読み方 人気者のラッコが生態系に果たす役割 • ミニ企画展「アリ... |
@@ -219,7 +219,7 @@ tags: [GoogleTrends, IssueSummary, Top100]
 | 37 | **bbc darts** | 100+ | • World Darts Championship results: Archie Self, 17, wins as Jonny Clayton knocked out • 'Next Luke Littler' Archie S... |
 | 38 | **mission impossible** | 100+ | • Denzel Washington Thriller From Christopher McQuarrie Adds 3 to Cast at Amazon MGM (Exclusive) • Denzel Washington'... |
 | 39 | **carabao cup draw semi final** | 10000+ | • Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four • Liverpool to play ... |
-| 40 | **phil jagielka** | 200+ | • Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder • Everton player tipped t... |
+| 40 | **phil jagielka** | 200+ | • Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder • Everton Weigh Harrison ... |
 | 41 | **laurentides** | 200+ | • «C'est carrément du vol»: une municipalité des Laurentides hausse les taxes de près de 25 % • Taxation à Sainte-Aim... |
 | 42 | **7 jours** | 100+ | • Mariloup Wolfe : 10 ans après les bouleversements, le bilan d’une nouvelle vie • La populaire série «Les Pays d’en ... |
 | 43 | **blackberry stock** | 200+ | • BlackBerry Reports Third Quarter Fiscal Year 2027 Results • BlackBerry blows past earnings forecast in third quarte... |
@@ -231,14 +231,14 @@ tags: [GoogleTrends, IssueSummary, Top100]
 | 49 | **nasdaq today** | 200+ | • Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound • Tech Futures Fall On Micron After Nvid... |
 | 50 | **bangladesh vs new zealand** | 100+ | • White Ferns v Bangladesh live updates, first ODI • Izzy Sharp’s 53 Powers New Zealand to a 3-0 T20I Whitewash of Ba... |
 | 51 | **atar results 2026 qld** | 100+ | • What happens if you did not get the ATAR score you need for university? • Life lessons learnt beyond the classroom ... |
-| 52 | **vladimir putin** | 100+ | • Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses • Russian Offensive Camp... |
+| 52 | **vladimir putin** | 100+ | • Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses • Putin Orders Military ... |
 | 53 | **qantas seasonal flight changes 2027** | 200+ | • Qantas Suspends 12-Hour Nonstop Route For 7 Months In 2027: See Map Now • Qantas Airways exits entire country until... |
 | 54 | **mark zuckerberg** | 100+ | • The Zuckerbergs welcome their fourth baby with another Roman-inspired name • Mark Zuckerberg and Priscilla Chan ann... |
-| 55 | **bonds cyberattack live updates** | 500+ | • Businesses roll back working from home to combat massive cyber threat • Behind Australia's cyber attacks, a hidden ... |
-| 56 | **carabao cup draw** | 200+ | • Carabao Cup semifinal draw: When is it, how to watch? • Carabao Cup draw: Man City to face Everton, Liverpool play ... |
+| 55 | **bonds cyberattack live updates** | 500+ | • Businesses roll back working from home to combat massive cyber threat • Australia cyberattack live updates: Bonds c... |
+| 56 | **carabao cup draw** | 200+ | • Carabao Cup semifinal draw: When is it, how to watch? • Carabao Cup semi-final draw: Everton handed holders Man Cit... |
 | 57 | **storm sign saifiti from knights** | 200+ | • Saifiti to leave Knights as Bostock firms to join Newcastle in 2028 • Storm secure Origin gun in rare win amid turb... |
 | 58 | **archewell** | 200+ | • Meghan and Harry’s charity reports $4m deficit as donations plummet • Harry & Meghan’s charity Archewell: Spent lik... |
-| 59 | **benfica vs tondela** | 100+ | • Benfica 0 - 1 Tondela | Está inaugurado o marcador • Em direto/ Tondela-Benfica. Marco Silva volta à revolução e de... |
+| 59 | **benfica vs tondela** | 100+ | • Os suspeitos do costume: o golo da reviravolta do Benfica (vídeo) • Benfica 0 - 1 Tondela | Está inaugurado o marca... |
 | 60 | **peter wright** | 200+ | • Two-time world champion Peter Wright on proving doubters wrong • Darts star ranked 36th in world vows to win World ... |
 | 61 | **nike aktie** | 100+ | • Nike-Zahlen verfehlen Erwartungen • Top News im Newsticker +++ Nike-Zahlen verfehlen Erwartungen +++ • Nike-Aktie: ... |
 | 62 | **fortsetzung** | 100+ | • Über 500 Millionen Dollar eingespielt – und trotzdem keine Fortsetzung in Arbeit: Regisseur des Horror-Megahits 202... |
@@ -262,25 +262,25 @@ tags: [GoogleTrends, IssueSummary, Top100]
 | 80 | **micron share price** | 200+ | • Micron beats on earnings as revenue more than quadruples • Micron stock falls despite handily topping estimates ami... |
 | 81 | **thiago pitarch** | 100+ | • Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arteta into Real Madrid debate • From facing Man ... |
 | 82 | **crvena zvezda vs trabzonspor** | 200+ | • FK Crvena Zvezda vs Trabzonspor - Prediction, where to watch, kick-off time and line-ups 17-12-2026 • Red Star Belg... |
-| 83 | **botafogo x corinthians** | 200+ | • Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027 • Corinthians visita Botafogo para manter boa fase e s... |
-| 84 | **cruzeiro vitinho** | 200+ | • Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais • Dracena elogia interesse do Palmeiras em Dani... |
-| 85 | **união corinthians x são josé** | 200+ | • Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB • São José Basketball encara dois... |
+| 83 | **botafogo x corinthians** | 200+ | • Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027 • Assistir a Ao Vivo | Botafogo x Corinthians (Xsports... |
+| 84 | **cruzeiro vitinho** | 200+ | • Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais • Vitinho desperta interesse de clubes brasilei... |
+| 85 | **união corinthians x são josé** | 200+ | • Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB • Ceisc União Corinthians recebe ... |
 | 86 | **contrato** | 100+ | • Prazo para rever empréstimo previdenciário começa com contrato • Instituto de Mendonça tinha contrato com o DNIT ao... |
 | 87 | **mulher** | 1000+ | • Violência contra a mulher: Desigualdade de gênero e deveres da saúde • Serviços de saúde podem ampliar acolhimento ... |
 | 88 | **classificações de fk kauno žalgiris x freiburg** | 200+ | • Kauno Žalgiris vs Freiburg: UEFA Conference League stats & head-to-head • Preview: Kauno Zalgiris vs Freiburg - pre... |
 | 89 | **andriy lunin** | 200+ | • Darius: "El gol es mío, da igual" • Real Madrid sufrió al minuto con Ávila, pero Lunin se la tapó a Antonio Molina ... |
 | 90 | **anna archive** | 100+ | • Anna’s Archive shuts down following suspected enforcement action • ‘World’s largest open library’ goes offline unex... |
-| 91 | **補貼** | 200+ | '補貼' 검색 급증 이슈입니다. |
-| 92 | **00918** | 100+ | '00918' 검색 급증 이슈입니다. |
-| 93 | **aaoi** | 100+ | • Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong? • Applied Optoelectronics, Inc... |
+| 91 | **補貼** | 500+ | '補貼' 검색 급증 이슈입니다. |
+| 92 | **aaoi** | 100+ | • Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong? • Applied Optoelectronics, Inc... |
+| 93 | **00918** | 100+ | '00918' 검색 급증 이슈입니다. |
 | 94 | **国民年金** | 200+ | '国民年金' 검색 급증 이슈입니다. |
-| 95 | **國巨** | 100+ | • 國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元 • 國巨「對折再對折」45萬人慘套牢怎麼救？專家曝1招把輸的錢贏回來 • 國巨不妙了？明後年獲利遭下修 美系外資重砍目標價60％ |
-| 96 | **退休金** | 200+ | • 2027友善育兒新制元旦上路！HR必看的5大合規檢核：產假14週、育兒假60日與企業補助全解析 • 2026失業有什麼補助？「10筆錢」別忘記領！自願離職、中高齡都有錢拿， 申請方式條件一次看 • 2027勞保新制元旦上路！投保級... |
-| 97 | **amd** | 200+ | • Why Advanced Micro Devices Just Jumped Again • Trump Floats More Chip Exports to China: How to Play AMD Stock Here ... |
-| 98 | **消费 券** | 500+ | • 明11:00每人「400元消費券」開領！哪裡領、怎麼用、近600店速看 | 生活消費 | 生活 • 等了14年，台灣本島最高媽祖像完工了！53.6公尺巨像矗立台中海岸 • 消費券來了！現金「放大2倍」 12/18全台民眾都可領 |
-| 99 | **court** | 100+ | • Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court • Nancie Givens... |
-| 100 | **fraud** | 100+ | • EU prosecutors raid Madrid HQ of far-right Vox party amid fraud inquiry • EU graft busters ask Parliament to lift i... |
+| 95 | **美股盤後** | 100+ | '美股盤後' 검색 급증 이슈입니다. |
+| 96 | **國巨** | 100+ | • 國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元 • 國巨「對折再對折」45萬人慘套牢怎麼救？專家曝1招把輸的錢贏回來 • 國巨不妙了？明後年獲利遭下修 美系外資重砍目標價60％ |
+| 97 | **群創光電** | 100+ | '群創光電' 검색 급증 이슈입니다. |
+| 98 | **amd** | 200+ | • Why Advanced Micro Devices Just Jumped Again • Trump Floats More Chip Exports to China: How to Play AMD Stock Here ... |
+| 99 | **退休金** | 500+ | '退休金' 검색 급증 이슈입니다. |
+| 100 | **court** | 100+ | • Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court • Second lawsui... |
 
 
 ---
-*데이터 수집 일시: 2026-12-18 07:59:21 (KST)*
+*데이터 수집 일시: 2026-12-18 08:00:06 (KST)*
