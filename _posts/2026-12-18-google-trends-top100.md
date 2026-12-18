@@ -14,165 +14,173 @@ tags: [GoogleTrends, IssueSummary, Top100]
 
 ## 🏆 주요 트렌드 하이라이트 (1위 ~ 10위)
 
-### 1위: **nvda** (검색량: 200+)
+### 1위: **중동신도시** (검색량: 200+)
 
-![nvda](https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQAaNh2Lg4Jaqvt7w59hAgPYHZRFmxb_HD_Om8MHi65fdYIKxYW32wY4Q4g6gI)
+![중동신도시](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQu7cf8hmyzbykF1_G3RlhGJKirvFnNjDsgB2ctEb-yvN7EEGsuhPjzPK0zTBI)
 
 **💡 이슈 요약**
 
-• Nvidia's 50% Plunge Sparks Debate Over "Buy-the-Dip" Opportunity
-• Nvidia stock halves from October’s record high
-• History favors Nvidia bulls: The stock's past 50% drops all ended in recovery
+• [부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다
+• [1기 신도시, 다시 뛴다 | 중동] 중동신도시 내년 초까지 6곳 특별구역 지정… 2만570세대 규모
+• 상동 한아름마을 통합재건축…예비사업시행자 지정 신청
 
 **📰 관련 뉴스**
-- [Nvidia's 50% Plunge Sparks Debate Over "Buy-the-Dip" Opportunity](https://news.sbs.co.kr/english/article.do?news_id=N1008895989) (SBS 뉴스)
-- [Nvidia stock halves from October’s record high](https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1) (Financial Times)
-- [History favors Nvidia bulls: The stock's past 50% drops all ended in recovery](https://finance.yahoo.com/markets/stocks/article/history-favors-nvidia-bulls-the-stocks-past-50-drops-all-ended-in-recovery-232154950.html) (Yahoo Finance)
+- [[부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다](https://bizhankook.com/articles/bucheon-new-apartments-future.html) (비즈한국)
+- [[1기 신도시, 다시 뛴다 | 중동] 중동신도시 내년 초까지 6곳 특별구역 지정… 2만570세대 규모](https://www.arunews.com/news/articleView.html?idxno=70893) (한국주택경제신문)
+- [상동 한아름마을 통합재건축…예비사업시행자 지정 신청](https://www.bucheonnews.net/news/articleView.html?idxno=50376) (부천신문)
 
 ---
 
-### 2위: **축구** (검색량: 500+)
+### 2위: **농협은행** (검색량: 500+)
 
-![축구](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdrum9eMvGXS4j2j1-kmV_fJKWjCCOmg2nU3o8wCpeJOIKuKVSIKoRheXootA)
+![농협은행](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRe8G3_CxIw08h5qXWuhnTjTr5mJwHdgahqpyvsCBgLz-PeyhHpWtHrn-2bq30)
 
 **💡 이슈 요약**
 
-• 한국 U-18 축구, SBS컵 1차전 한일전 3-1 완승…산뜻한 출발
-• U-18 축구대표팀, 일본에 3-1 승…SBS컵 첫판 승리
-• "일본 안방서 통쾌한 3-1 완승!"… '2008년생' 김정수호, SBS컵 첫판부터 한일전 완벽 제압
+• '내가 잘못 봤나?'…저축은행 갔다가 깜짝 놀란 이유
+• 은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상
+• 주식 주춤하자…'최고 연 4%' 특판 예금 인기
 
 **📰 관련 뉴스**
-- [한국 U-18 축구, SBS컵 1차전 한일전 3-1 완승…산뜻한 출발](https://www.yna.co.kr/view/AKR20261217189000007) (연합뉴스)
-- [U-18 축구대표팀, 일본에 3-1 승…SBS컵 첫판 승리](https://www.yonhapnewstv.co.kr/news/AKR20261218061812aWU) (연합뉴스TV)
-- ["일본 안방서 통쾌한 3-1 완승!"… '2008년생' 김정수호, SBS컵 첫판부터 한일전 완벽 제압](https://www.fnnews.com/news/202612180216354512) (파이낸셜뉴스)
+- ['내가 잘못 봤나?'…저축은행 갔다가 깜짝 놀란 이유](https://www.hankyung.com/article/2026121771691) (한국경제)
+- [은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상](https://www.yna.co.kr/view/AKR20261218052900002) (연합뉴스)
+- [주식 주춤하자…'최고 연 4%' 특판 예금 인기](https://news.sbs.co.kr/news/endPage.do?news_id=N1008898688&plink=PLAY&cooper=RSS&autoplay=Y) (news.sbs.co.kr)
 
 ---
 
-### 3위: **정상빈** (검색량: 200+)
+### 3위: **리노베이션** (검색량: 200+)
 
-![정상빈](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQ_W8uN7qGwvJLbTA-eZrZNPVTg9ero5eu0voiaAbsfBDqRkfuBucy6Gthmcw)
+![리노베이션](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbsdypBQi2ebPW7NnPEA98kVAM-uzaxqPATg6nXLYVEAD3720TT7E8EqscUIk)
 
 **💡 이슈 요약**
 
-• [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소속팀 세인트루이스와 계약 종료···구단은 ...
-• [오피셜]깜짝 '공식발표', 손흥민 '와르르' 무너뜨린 일등 공신 붙잡는다...'韓 국대 출신' 정상빈, 세인트루이스와 본격 재계약 협상 돌입
-• [오피셜] 손흥민의 LAFC 무너뜨리더니 칼바람 속에서도 살아남나…세인트루이스, 8명과 결별 결정→정상빈과는 재계약 협상
+• Columbus city leaders host hearing on courthouse renovations, workers demand accountability
+• Inside Franklin County's aging courthouse: $260M renovation receives pushback
+• Columbus facing pushback on courthouse plans
 
 **📰 관련 뉴스**
-- [[오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소속팀 세인트루이스와 계약 종료···구단은 ...](https://sports.khan.co.kr/article/202612180606003) (스포츠경향)
-- [[오피셜]깜짝 '공식발표', 손흥민 '와르르' 무너뜨린 일등 공신 붙잡는다...'韓 국대 출신' 정상빈, 세인트루이스와 본격 재계약 협상 돌입](https://www.sportschosun.com/football/2026-12-18/202612180100106370008174) (스포츠조선)
-- [[오피셜] 손흥민의 LAFC 무너뜨리더니 칼바람 속에서도 살아남나…세인트루이스, 8명과 결별 결정→정상빈과는 재계약 협상](https://www.interfootball.co.kr/news/articleView.html?idxno=700887) (인터풋볼)
+- [Columbus city leaders host hearing on courthouse renovations, workers demand accountability](https://www.10tv.com/article/news/local/columbus-city-council-host-hearing-courthouse-renovations/530-f8909281-9c45-4971-acbc-bdd4ffdff0ad) (10TV)
+- [Inside Franklin County's aging courthouse: $260M renovation receives pushback](https://abc6onyourside.com/news/local/inside-franklin-countys-aging-courthouse-260m-renovation-receives-pushback-municipal-building-emergency-maintenance-domestic-relations-juvenile-court-columbus-city-council-tiara-ross-mayor-andrew-ginther) (WSYX)
+- [Columbus facing pushback on courthouse plans](https://www.nbc4i.com/news/local-news/columbus/columbus-facing-pushback-on-courthouse-plans/) (NBC4 WCMH-TV)
 
 ---
 
-### 4위: **모병제** (검색량: 200+)
+### 4위: **이재명** (검색량: 500+)
 
-![모병제](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRAx4yDfJWOmS0EuQY5Zu6K-Y7nXXhF-7njjcvJqg7BC8Odt2-4C4UJ4p1QSfk)
+![이재명](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRbG0DP7uVIiXAT4orSjAPo9NhohLVCLXU_p3RfhG4eiKL9DTfXc1pGg4O6QAY)
 
 **💡 이슈 요약**
 
-• ‘선택적 모병제’ 부사관 3년 복무땐 2700만 원 지급 검토
-• [단독]‘선택적 모병제’ 구체안 보니…의무복무 3년에 2700만 원 지원 검토
-• 당장 2027년 도입 추진...군대 가면 월급 합해 1억 받을까?
+• 李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]
+• 이 대통령 지지율 31% 취임 후 최저 [한국갤럽]
+• 박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것”
 
 **📰 관련 뉴스**
-- [‘선택적 모병제’ 부사관 3년 복무땐 2700만 원 지급 검토](https://www.donga.com/news/Politics/article/all/20261217/135222053/1) (동아일보)
-- [[단독]‘선택적 모병제’ 구체안 보니…의무복무 3년에 2700만 원 지원 검토](https://ichannela.com/news/detail/000000564934.do) (채널A)
-- [당장 2027년 도입 추진...군대 가면 월급 합해 1억 받을까?](https://www.wikitree.co.kr/articles/1184214) (위키트리)
+- [李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]](https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/) (조선일보)
+- [이 대통령 지지율 31% 취임 후 최저 [한국갤럽]](https://www.asiatoday.co.kr/kn/view.php?key=20261218010007751) (아시아투데이)
+- [박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 포착해나갈 것”](https://www.khan.co.kr/article/202612180834001) (경향신문)
 
 ---
 
-### 5위: **재난지원금** (검색량: 200+)
+### 5위: **kbo** (검색량: 200+)
+
+![kbo](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTbKMYYyXrEHRfrrVPxmNfgX7b0o2g0LKn5svxEqDS4Q1G4hYbqcMnYNHrCgQ4)
 
 **💡 이슈 요약**
 
-'재난지원금' 검색 급증 이슈입니다.
+• KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel
+• MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel
+• Hilliard and Daniel re-sign with KT after career turnarounds in Korea
 
+**📰 관련 뉴스**
+- [KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel](https://www.mlbtraderumors.com/2026/12/kbo-leagues-kt-wiz-re-sign-sam-hilliard-davis-daniel.html) (MLB Trade Rumors)
+- [MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard and Daniel](https://www.chosun.com/english/sports-en/2026/12/18/WJWJZOGZRRGJJKBDOFY5DAXMW4/) (조선일보)
+- [Hilliard and Daniel re-sign with KT after career turnarounds in Korea](https://biz.chosun.com/en/en-sports/2026/12/18/LGG5AFM62VENNDEOIK6FDYXRHQ/) (Chosunbiz)
 
 ---
 
-### 6위: **경찰** (검색량: 200+)
+### 6위: **인천광역시** (검색량: 100+)
 
-![경찰](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ8OZ2C2r7gHbJfjmjhMzBLJSwUZJmBfNrGDn_qqP-TPemVhzefld5yM8GYBXI)
+![인천광역시](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzKb4WEiPczneJvoz5328yiKY0LarC-sqR_VIL1XsI3fDYhTx9TbObgrly2Ac)
 
 **💡 이슈 요약**
 
-• 충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그
-• 서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입
-• 강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰
+• 인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증
+• 인천시, 스마트빌리지 성과 공유…시민 체감형 스마트도시 조성 박차
+• 인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대
 
 **📰 관련 뉴스**
-- [충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그](https://blog.naver.com/PostView.naver?blogId=cbe_news&logNo=224520361081&redirect=Dlog) (Naver Blog)
-- [서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입](https://www.newsis.com/view/NISX20261217_0003913837) (뉴시스)
-- [강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰](https://www.yna.co.kr/view/AKR20261216149900062) (연합뉴스)
+- [인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증](https://www.newstown.co.kr/news/articleView.html?idxno=726106) (뉴스타운)
+- [인천시, 스마트빌리지 성과 공유…시민 체감형 스마트도시 조성 박차](http://www.inews24.com/view/2038907) (아이뉴스24)
+- [인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대](https://sports.donga.com/region/article/all/20261218/135224003/1) (스포츠동아)
 
 ---
 
-### 7위: **배추** (검색량: 1000+)
+### 7위: **차정원** (검색량: 2000+)
 
-![배추](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0agTs0c2r8xoSL675URKJ0tdooalwx2cFhb56YqdmaKQ2PilGiOqibJrszEc)
+![차정원](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCXzfya9V0b8qgjEh8uTVAQOaIFbsa8zoIwhgyfS7WbPn4JNnbvTt1Ow3X77Y)
 
 **💡 이슈 요약**
 
-• 해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략
-• 대만·캐나다 넘어 유럽으로…해남 배추, 프랑스 첫 수출
-• 전남광주 해남산 배추, 프랑스 첫 수출…3.5t 선적
+• 차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”
+• [센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外
+• [엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말
 
 **📰 관련 뉴스**
-- [해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략](https://www.yna.co.kr/view/AKR20261217042200054) (연합뉴스)
-- [대만·캐나다 넘어 유럽으로…해남 배추, 프랑스 첫 수출](https://www.mt.co.kr/policy/2026/12/17/2026121709472699051) (머니투데이)
-- [전남광주 해남산 배추, 프랑스 첫 수출…3.5t 선적](https://www.newspim.com/news/view/20261217000339) (뉴스핌)
+- [차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워”](https://sports.donga.com/ent/article/all/20261218/135223653/1) (스포츠동아)
+- [[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外](https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1) (연합뉴스TV)
+- [[엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말](https://www.newsis.com/view/NISX20261218_0003914768) (뉴시스)
 
 ---
 
-### 8위: **경기도교육청 조원청사** (검색량: 200+)
+### 8위: **이삭토스트** (검색량: 200+)
 
-![경기도교육청 조원청사](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIFR5i8bB4dK9I2Jpnxv-SdDE855CrjCU9ZO_utwxa-iztlPAg6ZWkSMMxlXg)
+![이삭토스트](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTY1cnFm6zANutXtoS7Dg039GrzhrOlyfpfGvPJYpoN8fa8kNefE-FLWgmfBI8)
 
 **💡 이슈 요약**
 
-• 경기도교육청, '드림 온 콘서트' 개최
-• [위클리오늘] 경기 중·고생 500여 명, 스타와 진로 탐색
-• 어깨동무 연예인 봉사단, 포항 이어 경기 청소년들의 꿈을 깨운다…‘드림 ON’ 진로 콘서트 개최
+• ’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’
+• "토스트 굽는 성실한 청춘에 박수를"…'이순채 신드롬' 열광의 이유
+• ‘토스트 알바’ 깎아내린 김어준에 박지원 “민주당 스피커? 그건 오해”
 
 **📰 관련 뉴스**
-- [경기도교육청, '드림 온 콘서트' 개최](https://www.dailian.co.kr/news/view/1728763/%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD-%EB%93%9C%EB%A6%BC-%EC%98%A8-%EC%BD%98%EC%84%9C%ED%8A%B8-%EA%B0%9C%EC%B5%9C-2026) (데일리안)
-- [[위클리오늘] 경기 중·고생 500여 명, 스타와 진로 탐색](http://www.weeklytoday.com/news/articleView.html?idxno=805985) (위클리오늘)
-- [어깨동무 연예인 봉사단, 포항 이어 경기 청소년들의 꿈을 깨운다…‘드림 ON’ 진로 콘서트 개최](https://www.youthassembly.kr/news/1073185) (유스연합)
+- [’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’](https://www.yonhapnewstv.co.kr/news/AKR20261218091035dCU) (연합뉴스TV)
+- ["토스트 굽는 성실한 청춘에 박수를"…'이순채 신드롬' 열광의 이유](https://www.newsis.com/view/NISX20261218_0003914517) (뉴시스)
+- [‘토스트 알바’ 깎아내린 김어준에 박지원 “민주당 스피커? 그건 오해”](https://weekly.chosun.com/news/articleView.html?idxno=60823) (주간조선)
 
 ---
 
-### 9위: **마이크론 주가** (검색량: 1000+)
+### 9위: **해든이** (검색량: 200+)
 
-![마이크론 주가](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHwecx_q6SN_ZtLwwYwC-Xm2NqEqWou4KNFsI70rBRAvkZAii7dAgoVzcPs30)
+![해든이](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSCi1-cF9B7bCr6qiGVXDU_xTYkoAJdJSUciUZpJqsGnWys0zDMAaPDnzBU1vM)
 
 **💡 이슈 요약**
 
-• '메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까
-• 마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판"
-• 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)
+• [속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정
+• [속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정
+• ‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정
 
 **📰 관련 뉴스**
-- ['메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까](https://www.edaily.co.kr/News/Read?newsId=04933126645679504&mediaCodeNo=257) (이데일리)
-- [마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판"](https://www.yna.co.kr/view/AKR20261218016700009) (연합뉴스)
-- [마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보)](https://news.einfomax.co.kr/news/articleView.html?idxno=4450214) (연합인포맥스)
+- [[속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정](https://www.news1.kr/society/court-prosecution/6391323) (뉴스1)
+- [[속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정](https://www.ytn.co.kr/_cs/_ln_0103_202612181043263981_005.html) (YTN)
+- [‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정](https://www.donga.com/news/Society/article/all/20261218/135224562/1) (동아일보)
 
 ---
 
-### 10위: **real ávila – реал мадрид** (검색량: 200+)
+### 10위: **정은채** (검색량: 500+)
 
-![real ávila – реал мадрид](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS0iZg9mlHQsl0Go-LgsNKscC5hdlN0KgM7gQRI5DQTkQvB-fV-xA9pluDjMFI)
+![정은채](https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUO5YcafeJ3mNEl6IOpwBkXb2JteP_m4OaHuuZkygUIZQWqAeHEQZ5rLJhG9E)
 
 **💡 이슈 요약**
 
-• «Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск
-• Моуриньо доверился Лунину. Авила и Реал определили лучшего в Кубке Испании
-• Матч КФ Реал Авила - Реал Мадрид 17 декабря 2026
+• 석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜
+• [공식] 정은채·김충재 결별…공개 열애 2년 9개월 만
+• 정은채·김충재, 공개 연애 약 3년 만에 결별…"앞날 응원"
 
 **📰 관련 뉴스**
-- [«Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск](https://www.championat.ru/football/news-6744258-real-avila-real-madrid-pryamaya-onlajn-translyaciya-matcha-kubka-ispanii-nachnetsya-v-23-00-msk-17-dekabrya-2026-goda.html) (https://www.championat.ru/)
-- [Моуриньо доверился Лунину. Авила и Реал определили лучшего в Кубке Испании](https://sport.ua/news/935288-mourinyo-doverilsya-luninu-avila-i-real-opredelili-luchshego-v-kubke-ispanii) (Sport.ua)
-- [Матч КФ Реал Авила - Реал Мадрид 17 декабря 2026](https://bookmaker-ratings.ru/match/football/kubok-ispanii/real-avila-real-madrid-16-12-2026/) (Рейтинг Букмекеров)
+- [석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜](https://www.mt.co.kr/entertainment/2026/12/18/2026121811035859377) (머니투데이)
+- [[공식] 정은채·김충재 결별…공개 열애 2년 9개월 만](https://sports.donga.com/ent/article/all/20261218/135223917/1) (스포츠동아)
+- [정은채·김충재, 공개 연애 약 3년 만에 결별…"앞날 응원"](https://www.yna.co.kr/view/AKR20261218072300005) (연합뉴스)
 
 ---
 
@@ -180,107 +188,107 @@ tags: [GoogleTrends, IssueSummary, Top100]
 
 | 순위 | 키워드 | 검색량 | 관련 주요 뉴스 요약 |
 | :---: | :--- | :---: | :--- |
-| 1 | **nvda** | 200+ | • Nvidia's 50% Plunge Sparks Debate Over "Buy-the-Dip" Opportunity • Nvidia stock halves from October’s record high •... |
-| 2 | **축구** | 500+ | • 한국 U-18 축구, SBS컵 1차전 한일전 3-1 완승…산뜻한 출발 • U-18 축구대표팀, 일본에 3-1 승…SBS컵 첫판 승리 • "일본 안방서 통쾌한 3-1 완승!"… '2008년생' 김정수호, SB... |
-| 3 | **정상빈** | 200+ | • [오피셜] ‘공식 발표’ 손흥민을 격파한 ‘韓 축구 미래’ 정상빈, 소속팀 세인트루이스와 계약 종료···구단은 ... • [오피셜]깜짝 '공식발표', 손흥민 '와르르' 무너뜨린 일등 공신 붙잡는다...'韓 ... |
-| 4 | **모병제** | 200+ | • ‘선택적 모병제’ 부사관 3년 복무땐 2700만 원 지급 검토 • [단독]‘선택적 모병제’ 구체안 보니…의무복무 3년에 2700만 원 지원 검토 • 당장 2027년 도입 추진...군대 가면 월급 합해 1억 ... |
-| 5 | **재난지원금** | 200+ | '재난지원금' 검색 급증 이슈입니다. |
-| 6 | **경찰** | 200+ | • 충북교육청, 유관기관과 어린이 약취‧유인 예방 합동캠페인 : 네이버 블로그 • 서울경찰, 성탄절·해넘이·해맞이 인파 밀집 11곳 경찰력 집중 투입 • 강원경찰, 겨울방학 전까지 '하굣길 안전 하이웨이' 순찰 |
-| 7 | **배추** | 1000+ | • 해남 배추, 프랑스 첫 수출길…유럽인 입맛 공략 • 대만·캐나다 넘어 유럽으로…해남 배추, 프랑스 첫 수출 • 전남광주 해남산 배추, 프랑스 첫 수출…3.5t 선적 |
-| 8 | **경기도교육청 조원청사** | 200+ | • 경기도교육청, '드림 온 콘서트' 개최 • [위클리오늘] 경기 중·고생 500여 명, 스타와 진로 탐색 • 어깨동무 연예인 봉사단, 포항 이어 경기 청소년들의 꿈을 깨운다…‘드림 ON’ 진로 콘서트 개최 |
-| 9 | **마이크론 주가** | 1000+ | • '메모리 풍향계' 마이크론 실적발표…'고점론' 불식할까 • 마이크론 매출 366%↑ 역대 최대…"내년 HBM 완판" • 마이크론, 실적 호조에도 가이던스 실망감…시간외서 주가 급락(상보) |
-| 10 | **real ávila – реал мадрид** | 200+ | • «Реал Авила» — «Реал» Мадрид: онлайн-трансляция матча Кубка Испании начнётся в 23:00 мск • Моуриньо доверился Лунин... |
-| 11 | **martin expands seven kingdoms franchise** | 200+ | • George R. R. Martin Officially Expands the ‘A Knight of the Seven Kingdoms’ Universe • The best HBO show of 2026 is... |
-| 12 | **secret wars release date** | 200+ | • Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start • Kevin Feige say... |
-| 13 | **nasdaq composite** | 1000+ | • Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders • Buyers in the Nasdaq C... |
-| 14 | **sue walsh** | 200+ | • Carolina Mourns The Passing Of Tar Heel Legend Sue Walsh • UNC mourns loss of legendary swimmer Sue Walsh, an all-t... |
-| 15 | **49ers injury report** | 200+ | • Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC • 49ers Officially Rule Out Key Starter... |
-| 16 | **kaliningrad** | 200+ | • „Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten... |
-| 17 | **brock purdy stats** | 500+ | • Week 15 NFL MVP tracker: Brock Purdy's award to lose heading into final month of 2026 season • Josh Allen jumps, bu... |
-| 18 | **oreo** | 200+ | • Everyone's hating on the new OREO logo – but I kind of love it • New OREO Logo Leaks Before 2027 Rollout and the In... |
-| 19 | **chargers schedule** | 500+ | • Chargers activate S Derwin James before Thursday’s game vs. 49ers • Chargers star safety Derwin James activated fro... |
-| 20 | **arkansas supreme court** | 200+ | • Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’ • Arkansas Supreme Court suspends chief justic... |
-| 21 | **池田浩二** | 100+ | • 【ボートレース】峰竜太がＴＲ２ｎｄ逃げ切り発進！抽選は２号艇「結局運だけど、それに負けないくらいの自分の中の気迫を感じる」～大村ＧＰ（スポーツ報知） • 定松勇樹がＴＲ２ｎｄ２号艇４着発進「調整をやり直します」抽選は６号艇～大村Ｇ... |
-| 22 | **渋滞情報** | 1000+ | • JR山陽線で列車に遅れ 線路内のくぼみで一時運転見合わせ 岡山・浅口市（KSB瀬戸内海放送） • 【交通情報】山陽新幹線 厚狭駅～小倉駅で運転見合わせ 新下関駅構内で架線に支障物 • 九州新幹線 平常運転（12月17日） |
-| 23 | **ado stranger than heaven** | 200+ | • 『STRANGER THAN HEAVEN』 セーブデータを製品版に引き継ぎ可能な体験版配信中！ Snoop Dogg、Tori Kelly、藤原聡（Official髭男dism）、Adoらが歌う メインテーマの配信もスタート •... |
-| 24 | **海遊館** | 200+ | • 「海遊館でラッコにはまった人に！」ブルーブルーエの『ラッコデザインのペンケース』がぬいぐるみみたいで癒される！しかも、2000円台（LIMO） • 浜学園流ニュースの読み方 人気者のラッコが生態系に果たす役割 • ミニ企画展「アリ... |
-| 25 | **エプスタイン** | 100+ | • 米議会 圧倒的多数で拒否権を覆す • エプスタイン文書公開法成立、トランプ氏の拒否権覆す 共和議員も反旗 • アメリカ議会下院 トランプ大統領が拒否権行使の“エプスタイン法案”を再可決 |
-| 26 | **ワトフォード** | 100+ | • J1長崎保有のジャパネットホールディングス イングランド2部ワトフォードを買収へ（スポニチアネックス） • 日本企業の英２部ワトフォード買収交渉が大詰め 英メディアが一斉報道 買収なら森保一監督の招へい案も • 森保一監督、イング... |
-| 27 | **釧路 天気** | 100+ | • 【北海道(釧路・根室・十勝地方)】12/18の天気予報 • 【札幌市中央区】12/18 最高5℃、冷え込み、昼間は雪や雨、風もややある予想【朝版】 • 19日夜にかけ「警報級」暴風雪の予想 宗谷・留萌・石狩管内 |
-| 28 | **ナスダック100指数** | 500+ | • 米アンソロピックのナスダック100採用、スペースXよりなぜ6営業日遅い？ ファスト・エントリーに「見直し月」の調整条項 • アンソロピック株に約2兆円の買い需要？ナスダック100採用へ • Anthropic、米ラッセル指数に採用... |
-| 29 | **イラン** | 100+ | • 米イスラエル、22日に首脳会談（時事通信） • Eisenkot ousts Netanyahu, takes power with fragile new government イスラエル政権交代 アイゼンコット氏が新首相に ネ... |
-| 30 | **ハンス=ディーター･フリック** | 100+ | • Real Sociedad again: can Flick end 2026 with the feat that has eluded him? • Flick’s Barcelona one win away from a ... |
-| 31 | **is there a post credit scene in doomsday** | 500+ | • What Is Infinity Vision? Why You Should Double-Check Your ‘Avengers: Doomsday’ Tickets • How Many Post-Credits Scen... |
-| 32 | **chris evans** | 200+ | • Robert Downey Jr. Gets Surprise ‘Sexiest Man Alive’ Push From Avengers Costars • Chris Hemsworth jokes about Doomsd... |
-| 33 | **pdc world championship 2027** | 100+ | • Licensable picture: 2027 PDC World Darts Championship • Licensable picture: UEFA Conference League - KAA Gent v SK ... |
-| 34 | **darryl pilgrim** | 500+ | • What time is Ricky Evans playing at the World Darts Championship tonight? • Ricky Evans vs Darryl Pilgrim Preview &... |
-| 35 | **oscar naasei** | 200+ | • "Barefoot, with a mother who sold charcoal": the fairytale story of Oscar Naasei, Mourinho's latest weapon • Ghanai... |
-| 36 | **pdc order of merit** | 100+ | • How do darts world rankings work? • Michael van Gerwen drops 12 places to 18th in the provisional rankings without ... |
-| 37 | **bbc darts** | 100+ | • World Darts Championship results: Archie Self, 17, wins as Jonny Clayton knocked out • 'Next Luke Littler' Archie S... |
-| 38 | **mission impossible** | 100+ | • Denzel Washington Thriller From Christopher McQuarrie Adds 3 to Cast at Amazon MGM (Exclusive) • Denzel Washington'... |
-| 39 | **carabao cup draw semi final** | 10000+ | • Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four • Liverpool to play ... |
-| 40 | **phil jagielka** | 200+ | • Phil Jagielka shares why Harrison Armstrong is desperate after meeting Everton midfielder • Everton Weigh Harrison ... |
-| 41 | **laurentides** | 200+ | • «C'est carrément du vol»: une municipalité des Laurentides hausse les taxes de près de 25 % • Taxation à Sainte-Aim... |
-| 42 | **7 jours** | 100+ | • Mariloup Wolfe : 10 ans après les bouleversements, le bilan d’une nouvelle vie • La populaire série «Les Pays d’en ... |
-| 43 | **blackberry stock** | 200+ | • BlackBerry Reports Third Quarter Fiscal Year 2027 Results • BlackBerry blows past earnings forecast in third quarte... |
-| 44 | **joel embiid** | 100+ | • Agent touts Joel Embiid's impact for 76ers, says it'll continue as rumors swirl • Should 76ers consider an Embiid-A... |
-| 45 | **estate of michael jackson** | 100+ | • Michael Jackson's estate claims Paris Jackson's legal challenge filled with 'factual errors' and 'vitriol' • Michae... |
-| 46 | **massey tunnel** | 100+ | • Province cancels tunnel, commits to new Fraser River bridge • B.C. government cancels tunnel at Massey crossing, co... |
-| 47 | **journaliste** | 1000+ | • Le journaliste et documentariste français Serge Moati est décédé • Le journaliste et documentariste français Serge ... |
-| 48 | **is doomsday out** | 1000+ | • ‘Avengers: Doomsday’ settles into a numbing routine of live, die, repeat, who cares? • Disney stock drops after 'Av... |
-| 49 | **nasdaq today** | 200+ | • Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound • Tech Futures Fall On Micron After Nvid... |
-| 50 | **bangladesh vs new zealand** | 100+ | • White Ferns v Bangladesh live updates, first ODI • Izzy Sharp’s 53 Powers New Zealand to a 3-0 T20I Whitewash of Ba... |
-| 51 | **atar results 2026 qld** | 100+ | • What happens if you did not get the ATAR score you need for university? • Life lessons learnt beyond the classroom ... |
-| 52 | **vladimir putin** | 100+ | • Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses • Putin Orders Military ... |
-| 53 | **qantas seasonal flight changes 2027** | 200+ | • Qantas Suspends 12-Hour Nonstop Route For 7 Months In 2027: See Map Now • Qantas Airways exits entire country until... |
-| 54 | **mark zuckerberg** | 100+ | • The Zuckerbergs welcome their fourth baby with another Roman-inspired name • Mark Zuckerberg and Priscilla Chan ann... |
-| 55 | **bonds cyberattack live updates** | 500+ | • Businesses roll back working from home to combat massive cyber threat • Australia cyberattack live updates: Bonds c... |
-| 56 | **carabao cup draw** | 200+ | • Carabao Cup semifinal draw: When is it, how to watch? • Carabao Cup semi-final draw: Everton handed holders Man Cit... |
-| 57 | **storm sign saifiti from knights** | 200+ | • Saifiti to leave Knights as Bostock firms to join Newcastle in 2028 • Storm secure Origin gun in rare win amid turb... |
-| 58 | **archewell** | 200+ | • Meghan and Harry’s charity reports $4m deficit as donations plummet • Harry & Meghan’s charity Archewell: Spent lik... |
-| 59 | **benfica vs tondela** | 100+ | • Os suspeitos do costume: o golo da reviravolta do Benfica (vídeo) • Benfica 0 - 1 Tondela | Está inaugurado o marca... |
-| 60 | **peter wright** | 200+ | • Two-time world champion Peter Wright on proving doubters wrong • Darts star ranked 36th in world vows to win World ... |
-| 61 | **nike aktie** | 100+ | • Nike-Zahlen verfehlen Erwartungen • Top News im Newsticker +++ Nike-Zahlen verfehlen Erwartungen +++ • Nike-Aktie: ... |
-| 62 | **fortsetzung** | 100+ | • Über 500 Millionen Dollar eingespielt – und trotzdem keine Fortsetzung in Arbeit: Regisseur des Horror-Megahits 202... |
-| 63 | **price** | 100+ | • Oil prices surge 4% as Iran escalates attacks on Middle East tankers • Oil Extends Rally as Iran Steps Up Attacks o... |
-| 64 | **dune part 3** | 1000+ | • ‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand • Dune: Part Three Is an Astonishing Spectacl... |
-| 65 | **rankingi wisła płock – lech poznań** | 2000+ | • Dwa rzuty karne i festiwal zmarnowanych okazji w Płocku. Lech dał się zaskoczyć • Festiwal niewykorzystanych szans.... |
-| 66 | **julian brandt** | 100+ | • Brandt-Transfer: Hat der BVB einen Fehler gemacht? • Ajax-Legende nimmt Julian Brandt auseinander: "Eine Schande" •... |
-| 67 | **dune 3 kritik** | 100+ | • Gegenentwurf zu Marvel: Denis Villeneuves "Dune 3" ist handgemacht - ein Qualitätsmerkmal? • "Dunesday": Zwei Holly... |
-| 68 | **denis villeneuve** | 200+ | • « Dunesday » : large victoire pour « Avengers Doomsday », mais pas de record battu • Au cinéma Pathé, on « croise d... |
-| 69 | **kawhi leonard** | 100+ | • Raptors say Leonard out at least two months after knee surgery • Devastating Kawhi injury news could position Clipp... |
-| 70 | **chris hemsworth** | 100+ | • What Chris Hemsworth Really Thinks About Working With Daughter India, 14, in Avengers: Doomsday • Chris Hemsworth’s... |
-| 71 | **streamer** | 200+ | • GTA VI is pulling non-gaming streamers into gaming, according to new Hatchet data • Who Is Kai Cenat Dating? The St... |
-| 72 | **getafe** | 100+ | • El Getafe se permite seguir soñando • Ajax 1 - Getafe 1: resumen, goles y resultado • Un milagro llamado Bordalás |
-| 73 | **vinicius júnior** | 100+ | • Real Ávila 1 x 3 Real Madrid | Copa do Rei: melhores momentos • Vini Jr mantém forma, Endrick aproveita chance rara... |
-| 74 | **brighton fc** | 200+ | • Panathinaikos 1-1 Brighton & Hove Albion: Hurzeler's side reach Conference League last 16 • (2) Panathinaikos v Bri... |
-| 75 | **polska** | 500+ | • Stało się. Polska traci pewną drużynę w pucharach. Ale zmiana w rankingu UEFA • Tak wygląda ranking UEFA po meczach... |
-| 76 | **s&p 500** | 100+ | • Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound • Tech Futures Fall On Micron After Nvid... |
-| 77 | **सोने चांदी** | 100+ | • Gold-Silver Big Change: शेयर बाजार सुस्त... लेकिन सोना-चांदी में पलट गया खेल, देख लें सुबह का भाव • गोल्ड में गिराव... |
-| 78 | **in** | 500+ | • Epstein files fight enters a new phase after Trump's veto defeat • Epstein Victims Sue Todd Blanche Under New Epste... |
-| 79 | **temp** | 200+ | • Sub-zero temperatures grip Kashmir valley ahead of peak winter onset on December 21 • After snowfall, chill intensi... |
-| 80 | **micron share price** | 200+ | • Micron beats on earnings as revenue more than quadruples • Micron stock falls despite handily topping estimates ami... |
-| 81 | **thiago pitarch** | 100+ | • Jose Mourinho hits back at critics by dragging Arsenal boss Mikel Arteta into Real Madrid debate • From facing Man ... |
-| 82 | **crvena zvezda vs trabzonspor** | 200+ | • FK Crvena Zvezda vs Trabzonspor - Prediction, where to watch, kick-off time and line-ups 17-12-2026 • Red Star Belg... |
-| 83 | **botafogo x corinthians** | 200+ | • Acompanhe ao vivo: Botafogo x Corinthians pelo NBB 2026/2027 • Assistir a Ao Vivo | Botafogo x Corinthians (Xsports... |
-| 84 | **cruzeiro vitinho** | 200+ | • Palmeiras faz consulta por Vitinho, lateral do Botafogo; saiba mais • Vitinho desperta interesse de clubes brasilei... |
-| 85 | **união corinthians x são josé** | 200+ | • Animado após vitória sobre o Flamengo, São José visita União Corinthians pelo NBB • Ceisc União Corinthians recebe ... |
-| 86 | **contrato** | 100+ | • Prazo para rever empréstimo previdenciário começa com contrato • Instituto de Mendonça tinha contrato com o DNIT ao... |
-| 87 | **mulher** | 1000+ | • Violência contra a mulher: Desigualdade de gênero e deveres da saúde • Serviços de saúde podem ampliar acolhimento ... |
-| 88 | **classificações de fk kauno žalgiris x freiburg** | 200+ | • Kauno Žalgiris vs Freiburg: UEFA Conference League stats & head-to-head • Preview: Kauno Zalgiris vs Freiburg - pre... |
-| 89 | **andriy lunin** | 200+ | • Darius: "El gol es mío, da igual" • Real Madrid sufrió al minuto con Ávila, pero Lunin se la tapó a Antonio Molina ... |
-| 90 | **anna archive** | 100+ | • Anna’s Archive shuts down following suspected enforcement action • ‘World’s largest open library’ goes offline unex... |
-| 91 | **補貼** | 500+ | '補貼' 검색 급증 이슈입니다. |
-| 92 | **aaoi** | 100+ | • Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong? • Applied Optoelectronics, Inc... |
-| 93 | **00918** | 100+ | '00918' 검색 급증 이슈입니다. |
-| 94 | **国民年金** | 200+ | '国民年金' 검색 급증 이슈입니다. |
-| 95 | **美股盤後** | 100+ | '美股盤後' 검색 급증 이슈입니다. |
-| 96 | **國巨** | 100+ | • 國巨跌到這價位能買了？花旗最新評價喊買 目標價卻從千元大砍到400元 • 國巨「對折再對折」45萬人慘套牢怎麼救？專家曝1招把輸的錢贏回來 • 國巨不妙了？明後年獲利遭下修 美系外資重砍目標價60％ |
-| 97 | **群創光電** | 100+ | '群創光電' 검색 급증 이슈입니다. |
-| 98 | **amd** | 200+ | • Why Advanced Micro Devices Just Jumped Again • Trump Floats More Chip Exports to China: How to Play AMD Stock Here ... |
-| 99 | **退休金** | 500+ | '退休金' 검색 급증 이슈입니다. |
-| 100 | **court** | 100+ | • Chief Justice Karen Baker says she will call for a grand jury to investigate Arkansas Supreme Court • Second lawsui... |
+| 1 | **중동신도시** | 200+ | • [부동산 인사이트] 30년 된 중동신도시, 부천의 미래는 새 아파트에 있다 • [1기 신도시, 다시 뛴다 | 중동] 중동신도시 내년 초까지 6곳 특별구역 지정… 2만570세대 규모 • 상동 한아름마을 통합재... |
+| 2 | **농협은행** | 500+ | • '내가 잘못 봤나?'…저축은행 갔다가 깜짝 놀란 이유 • 은행 예적금 금리 줄줄이 오른다…농협은행도 0.15%p 인상 • 주식 주춤하자…'최고 연 4%' 특판 예금 인기 |
+| 3 | **리노베이션** | 200+ | • Columbus city leaders host hearing on courthouse renovations, workers demand accountability • Inside Franklin Count... |
+| 4 | **이재명** | 500+ | • 李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽] • 이 대통령 지지율 31% 취임 후 최저 [한국갤럽] • 박지원 “이 대통령 지지율, 잘못하다가는 10%대···반전 기회 ... |
+| 5 | **kbo** | 200+ | • KBO League’s KT Wiz Re-Sign Sam Hilliard, Davis Daniel • MLB Trade Rumors Praises KT Wiz's Re-signing of Hilliard a... |
+| 6 | **인천광역시** | 100+ | • 인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증 • 인천시, 스마트빌리지 성과 공유…시민 체감형 스마트도시 조성 박차 • 인천시, 침수·보행안전·의료공백에 기술 입힌다…‘군·구 맞춤형 스마트서비스’ 확대 |
+| 7 | **차정원** | 2000+ | • 차정원, ♥하정우와 결혼 나흘 만에 소감…“많이 속상하고 아쉬워” • [센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外 • [엔터, 지금 뉴시스]차정원 결혼 소감, 빠니보틀 프러포즈…핑크빛 연말 |
+| 8 | **이삭토스트** | 200+ | • ’3,900만뷰’ 이순채, 직접 밝힌 내공 비결...중학생 때부터 ’이 고민’ • "토스트 굽는 성실한 청춘에 박수를"…'이순채 신드롬' 열광의 이유 • ‘토스트 알바’ 깎아내린 김어준에 박지원 “민주당 스... |
+| 9 | **해든이** | 200+ | • [속보] 생후 4개월 '해든이' 학대 살해 친모, 징역 35년 확정 • [속보] 대법, '해든이 사건' 친모 상고 기각...징역 35년 확정 • ‘여수 영아 학대 사망’ 친모, 2심서 감형된 징역 35년 확정 |
+| 10 | **정은채** | 500+ | • 석 달 전까지 애정 과시했는데…정은채·김충재, 3년만 결별, 왜 • [공식] 정은채·김충재 결별…공개 열애 2년 9개월 만 • 정은채·김충재, 공개 연애 약 3년 만에 결별…"앞날 응원" |
+| 11 | **loki** | 500+ | • Avengers: Doomsday Timeline Explained – When Does The Marvel Movie Take Place? • Did the Time Heist Lead to AVENGER... |
+| 12 | **next marvel movie after doomsday** | 200+ | • All 6 Upcoming Marvel Movies After 'Avengers: Doomsday' • ‘Avengers: Secret Wars’ Headlines The Upcoming MCU Movies... |
+| 13 | **green card social media requirement** | 500+ | • Green Card Holders Face New Citizenship Application Change from Trump Admin • N-400 Social Media Handles: USCIS Add... |
+| 14 | **vanessa kirby** | 500+ | • Vanessa Kirby Reveals the Strange Reality of Filming Avengers: Doomsday While Pregnant • Fantastic Four Star Looks ... |
+| 15 | **rich eisen** | 200+ | • Rich Eisen to Anchor Late Edition of SportsCenter Thursday • Rich Eisen Returns to the SportsCenter Desk Thursday N... |
+| 16 | **viola davis** | 2000+ | • Viola Davis Is All Smiles as She Makes Rare Red Carpet Appearance with Daughter Genesis, 16, at “Avengers: Doomsday... |
+| 17 | **anya taylor-joy** | 2000+ | • Anya Taylor-Joy Puts the Underboob Crop Top to Work • Anya Taylor-Joy Makes the Case for Winter Underboob in a Blac... |
+| 18 | **simu liu** | 1000+ | • Simu Liu Addresses Anthony Mackie’s Comment About Bonding Over Hating an Actor • Anthony Mackie, Simu Liu bonded ov... |
+| 19 | **anderson cooper** | 200+ | • CNN Going Big For New Year’s Eve as Anderson Cooper and Andy Cohen Celebrate 10 Years Hosting • Tim McGraw, Matchbo... |
+| 20 | **indio falconer downey** | 200+ | • Robert Downey Jr.’s Son Indio, 33, Towers Over Him at First Joint Appearance in 4 Years • Robert Downey Jr. Shares ... |
+| 21 | **バラエティ番組** | 200+ | • ILLIT ウォンヒ、憧れの先輩IUとバラエティ番組「暇さえあれば」で初共演！（Kstyle） • ILLIT ウォンヒ、憧れの先輩IUとバラエティ番組「暇さえあれば」で初共演！ • 芦田愛菜&高橋文哉がスパイ参戦！甘々大悟と強気山内 |
+| 22 | **自民党** | 100+ | '自民党' 검색 급증 이슈입니다. |
+| 23 | **オープン戦** | 200+ | • プロ野球OP戦の日程発表で騒然「久しぶりに聞いたわ」 甲子園での阪神戦で異例の対応「残念やなぁ」（THE ANSWER） • 【巨人】松井監督のＯＰ戦初陣は２・２０那覇で広島戦 沢村栄治の故郷伊勢でも…オープン戦日程発表 • 阪神... |
+| 24 | **セブンネット ちいかわ** | 1000+ | • 【ファミマ】「鬼滅の刃」コラボ 炭治郎、冨岡義勇、猗窩座イメージした恵方巻き ふろしき＆巾着袋付き（オトナンサー） • 店内手巻きでお届けする、ほっかほっか亭の「恵方巻」店頭ご予約を12月21日より開始！2027年は「牛プルコギ巻... |
+| 25 | **ヒルナンデス** | 200+ | • 『ヒルナンデス！』ロケ、映り込んだ2人に「目立つなぁ」→実は芸能人でネット「ほんまに可愛すぎて」（ENCOUNT） • 『ヒルナンデス！』ロケ、映り込んだ2人に「目立つなぁ」→実は芸能人でネット「ほんまに可愛すぎて」 • 『ヒルナ... |
+| 26 | **ミン・ヒジン** | 500+ | • 韓国HYBE「ミン・ヒジン氏、新事務所の株式譲渡を持ちかけNewJeansに契約破棄を促した」（KOREA WAVE） • ＮｅｗＪｅａｎｓとＮＥＬＬの事例から考える「音楽の主人は誰か」 : 文化 • HYBE、ミン・ヒジン元代表... |
+| 27 | **ウォロディミル ゼレンスキー** | 500+ | • ゼレンスキー氏、トランプ氏の主張は「ばかげている」 「ウクライナは和平求めていない」発言に反発（BBC News） • 「ゼレンスキー氏は平和望む」 EU首脳らトランプ氏発言に反論 • 「プーチン氏側、立っている」 トランプ氏に不... |
+| 28 | **日本レコード大賞 特別賞** | 2000+ | • レコ大 EBiDANは9組59人が集結 • 川口春奈、“ママになって初”『レコ大』司会　約50年ぶり“4年連続同コンビ”に安住紳一郎アナ「今年もご一緒できるのか気になっていたので…」 • EBiDAN9組、&TEAM、ハロプロ7組... |
+| 29 | **水谷隼** | 500+ | • 株でボロ負けの水谷隼、現在の保有株スクショで紹介 ネットざわつく「結構上のポジやね」（オリコン） • 水谷隼 株取引のスクショで保有株を紹介 ネットが反応 (2026年12月18日掲載) • 「8000万円一瞬でなくなった」水谷隼... |
+| 30 | **詐欺罪** | 200+ | • 【速報】チャン・ユンジョンの母、娘の名前持ち出し3100万ウォン詐欺…控訴審も懲役10カ月 • 歌手チャン・ユンジョンの母、詐欺事件の控訴審判決へ • 「申し訳ありませんでした」と涙ぐむチャン・ユンジョンの母、控訴審判決は本日…一... |
+| 31 | **set for life results** | 100+ | • Lottery results LIVE: National Lottery Set For Life draw tonight, December 17, 2026 • National Lottery Set For Life... |
+| 32 | **nz vs aus** | 100+ | • Australia v New Zealand: second men’s Test, day two – live • Duffy and Smith lift New Zealand to 384 with a key eig... |
+| 33 | **betfair** | 100+ | • Horse Racing Tips: Katie Midwinter is backing Questions to provide the answers at Lingfield in her Thursday column ... |
+| 34 | **marvel avengers doomsday** | 1000+ | • ‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You... |
+| 35 | **nuggets vs hawks** | 200+ | • Hawks 122-115 Nuggets (Dec 17, 2026) Game Recap • Atlanta Hawks vs Denver Nuggets Prediction, Picks & Odds | NBA Th... |
+| 36 | **chris hemsworth** | 100+ | • Robert Downey Jr. Gets Surprise ‘Sexiest Man Alive’ Push From Avengers Costars • Chris Hemsworth jokes about Doomsd... |
+| 37 | **florence pugh** | 100+ | • How Florence Pugh conquered Hollywood on her own terms • Don’t Expect Florence Pugh to Partake in ‘Pughsday’ • ‘Pug... |
+| 38 | **anthropic** | 200+ | • Anthropic offers $100m in grants to test AI-generated biology • Anthropic launches Claude Conjectures: an open cata... |
+| 39 | **football carabao cup draw** | 10000+ | • Man City to face Everton, Liverpool land Palace in EFL Cup semis • Fleetwood vs Everton LIVE! Carabao Cup quarter-f... |
+| 40 | **fantastic four** | 200+ | • Avengers: Doomsday Has a Hidden Reference to the Darkest Fantastic Four Story • Avengers: Doomsday's Multiversal Ca... |
+| 41 | **49ers standings** | 500+ | • NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions • NFL Playoff Bracket Picture 2026... |
+| 42 | **nikola jokić** | 100+ | • Nuggets trading Aaron Gordon to Clippers for Hachimura, Jones, Dunn • The Nuggets Made the Trade Nikola Jokic Neede... |
+| 43 | **quentin johnston** | 100+ | • Quentin Johnston, Malik Nabers highlight Week 15’s Regression Files • Regression Alert: Week 15 • NFL Air Yards Rep... |
+| 44 | **trevon brazile** | 100+ | • Trevon Brazile contributes 11/9 line as starter • Dean Wade (hamstring) available vs. Dallas • Jaylen Brown (hamstr... |
+| 45 | **jessica biel** | 200+ | • Jessica Biel Says Justin Timberlake Getting Cast in The Social Network Sent Her Down a ‘Dark Hole’ • Jessica Biel a... |
+| 46 | **nepal vs namibia** | 200+ | • CWC Qualifier Play-off: Fascinating run home in Nepal • Eagles bowl Jersey out for 163 in Kathmandu Sports Reporter... |
+| 47 | **andrew mahn** | 200+ | • Manhunt underway after American fugitive’s plane lands at Quebec airport • An American Accused of Hacking Motorola ... |
+| 48 | **bom** | 2000+ | • Tasmania's ocean heat forecast outgrows BOM's colour scale • Warming Oceans Will Be Too Hot For Tasmania To Handle ... |
+| 49 | **isuzu recall** | 200+ | • Isuzu D-Max and MU-X recalled • Fault with popular 4WDs could strand 19,000 owners • Isuzu recalls almost 19,000 D-... |
+| 50 | **radar** | 200+ | • LIG D&A inks $123M deal to develop radar payload for multipurpose satellite • South Korea to procure additional sof... |
+| 51 | **new zealand national cricket team** | 100+ | • NZ innings finally comes to an end as Swepson finishes with three wickets • Australia v New Zealand: second men’s T... |
+| 52 | **carlton captain patrick cripps baby** | 100+ | • It’s a boy! WA footy star welcomes second child • ‘Welcome to the world Cooper Leo’: New recruit for Cripps family ... |
+| 53 | **australia vs sri lanka** | 2000+ | • Tahlia McGrath takes 5-14 as Australia beat Sri Lanka by five wickets in first women’s ODI • One-dayers in focus as... |
+| 54 | **nrl takeover embattled tigers club** | 1000+ | • NRL to have say on Wests Tigers colours, board changes in major revamp • NRL announces historic move in landmark Ti... |
+| 55 | **luke favaloro london** | 1000+ | • Dead Australian's family have lost faith in UK police, inquest hears • Dead Australian's family have lost faith in ... |
+| 56 | **conscription** | 200+ | • UK prepares new war plan in event of Russian attack • Burnham moots conscription, as UK military chief outlines “ca... |
+| 57 | **unfall** | 2000+ | • Tödlicher Unfall im Berufsverkehr: 22-Jähriger stirbt nach Frontalcrash auf der B55 in Olpe • Update: Schwerer Unfa... |
+| 58 | **merz news** | 2000+ | • Was das Duo Schwesig-Heil für die Koalition bedeuten könnte • SPD: Manuela Schwesig bekennt sich zu Schwarz-Rot • K... |
+| 59 | **крымский мост** | 100+ | • Ракеты и беспилотники вновь атаковали Крымский мост: раздались взрывы • Ракеты попали в Крымский мост – соцсети • У... |
+| 60 | **ampel** | 100+ | • Fußgängerin schlägt Polizisten ihre Handtasche ins Gesicht Ampelausfall an wichtiger Berliner Kreuzung dauert an – ... |
+| 61 | **echtzeit-strategiespiel** | 100+ | 'echtzeit-strategiespiel' 검색 급증 이슈입니다. |
+| 62 | **eintracht braunschweig** | 100+ | • Das Rätsel um Kessel: Freiwilliger Rückzug oder zum Abschied gedrängt? • Was gerade wirklich im Eintracht-Hintergru... |
+| 63 | **antonio nusa** | 200+ | • RB Leipzig ready to block January move by Arsenal for Antonio Nusa • Chelsea out to DERAIL Arsenal's Antonio Nusa d... |
+| 64 | **scuderia ferrari** | 100+ | • Günther Steiner on the team principal role at Ferrari: “I’m no wiser!” • Inside Ferrari's intriguing Christmas lunc... |
+| 65 | **weihnachtsferien nrw 2026** | 1000+ | • Weihnachtsferien NRW 2026 Ab wann haben Schüler frei & wann startet der Unterricht wieder? • Wann und wie lange sin... |
+| 66 | **dividende** | 200+ | • Ex-Dividende am 18.12.: Paccar ab heute ohne Extra • Paccar Aktie: Sonderdividende von 1,80 US-Dollar je Aktie besc... |
+| 67 | **intelligence artificielle** | 200+ | • CRMs still matter in the AI era, but advisors see less of them • The CRM That Maintains Itself: Inside the Intellig... |
+| 68 | **largentière** | 200+ | • Ardèche : une voiture chute de 20 mètres dans une rivière à Largentière, une victime en urgence absolue • Ardèche. ... |
+| 69 | **rennes** | 2000+ | • Un jeune homme de 19 ans se suicide dans les toilettes des urgences du CHU de Rennes : les syndicats tirent la sonn... |
+| 70 | **camille gottlieb** | 200+ | • Aux côtés de Camille, Stéphanie de Monaco dégaine pull de Noël, Michael Jackson et drag show pour les fêtes • En pu... |
+| 71 | **muriel robin** | 200+ | • Pierre Palmade s'exprime pour la première fois, deux ans après sa condamnation pour un accident de la route, dans u... |
+| 72 | **ille-et-vilaine** | 200+ | • Le top 5 des communes les plus peuplées d’Ille-et-Vilaine change : voici les nouveaux chiffres de la population dan... |
+| 73 | **lamballe** | 200+ | • À Lamballe, une exposition d’estampes et lithographies de Henri Rivière dévoile les paysages bretons dans le style ... |
+| 74 | **stéphane bern** | 200+ | • Les vitraux « illégaux » de Notre-Dame de Paris ? Catherine Pégard répond aux accusations de Stéphane Bern • « Ces ... |
+| 75 | **nuggets – hawks** | 500+ | • Hawks 122-115 Nuggets (Dec 17, 2026) Game Recap • Jokić pours in 29/11/9/2/1 line with 10 turnovers • Polymarket Pr... |
+| 76 | **जोफ्रा आर्चर** | 5000+ | • PSL vs IPL: 'फेंकू सुपर लीग...', राजस्थान रॉयल्स ने पाकिस्तान सुपर लीग की उड़ाई खिल्ली, जोफ्रा आर्चर ने ठुकराया ऑफर... |
+| 77 | **ఇంటింటి రామాయణం** | 100+ | • Intinti Ramayanam Today డిసెంబర్ 18 ఎపిసోడ్: సాక్ష్యాలతో సహా పల్లవి నేరాన్ని నిరూపించిన ఎస్సై అభిరామ్.. విడాకులతో ప... |
+| 78 | **ലക്ഷദ്വീപ്** | 200+ | • നിയന്ത്രണങ്ങളിൽ വലഞ്ഞ് ലക്ഷദ്വീപ്; ഭക്ഷ്യക്ഷാമം രൂക്ഷം, ഹോട്ടലുകൾക്ക് അടക്കം അടയ്ക്കുന്നു • ഉരുക്കളിലെ ചരക്കുനീക്കം... |
+| 79 | **प्रताप सरनाईक** | 200+ | • महाराष्ट्र में खत्म हो सकता है नेताओं की गाड़ियों का VIP कल्चर, विधायकों-सांसदों के स्टिकर हटाने की तैयारी • छिन सक... |
+| 80 | **guru randhawa** | 200+ | • 6 Bullets Fired At Guru Randhawa's Ancestral Home In Punjab's Gurdaspur, Probe On • Shots fired at singer Guru Rand... |
+| 81 | **interest rate** | 200+ | • Bank of Japan raises rates to 31-year high, signals more hikes • Asian Stocks Rise, Yen Holds Gains After BOJ Hike:... |
+| 82 | **phoebe litchfield** | 500+ | • Cricket stars front 'Together, we've got this covered' sun safety push • Press conference with Minister Butler, Ade... |
+| 83 | **indian bank** | 500+ | • ICICI Bank revises FD interest rates | It's lowest interest rate is 3% | Inshorts • HDFC Bank hikes FD interest rat... |
+| 84 | **sl w vs aus w** | 200+ | • SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary • ‘Four Spinners Is Definitely An Option... |
+| 85 | **महेंद्र सिंह धोनी** | 200+ | • CSK ने आईपीएल 2027 से पहले खेला गजब का दांव, 14.20 करोड़ का खिलाड़ी केवल 30 लाख में ले लिया • IPL 2027 Auction: 14.... |
+| 86 | **76ers x dallas mavericks** | 2000+ | • LeBron James sends strong message to Cooper Flagg after epic matchup • Tyrese Maxey News: Drains five triples in wi... |
+| 87 | **nickeil alexander-walker** | 500+ | • Hawks 122-115 Nuggets (Dec 17, 2026) Game Recap • Jokić pours in 29/11/9/2/1 line with 10 turnovers • Polymarket Pr... |
+| 88 | **avengers secret wars** | 100+ | • 13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It • Disney Confirms Avengers: Doomsday Post-Credits... |
+| 89 | **rauls elenco** | 500+ | • Com elenco e diretor ideais, 'Rauls' acerta ao expor o impacto real por trás dos golpes virtuais • O que significa ... |
+| 90 | **everton cebolinha santos** | 1000+ | • Santos renova com Everton Cebolinha • Odorico Roman fala sobre interesse do Grêmio em Arthur e Cebolinha: "Renato t... |
+| 91 | **attack on titan** | 100+ | • J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros • Attack on Titan Of... |
+| 92 | **thunderbolts** | 200+ | • Florence Pugh's 127-Minute Sci-Fi Action Is a Global Streaming Hit 8 Days Before Return • These 2 MCU Movies Are Be... |
+| 93 | **split payment** | 100+ | • Especialista esclarece que Pix não será taxado • Pix em 2027: o que muda com as novas regras do Banco Central • Pix... |
+| 94 | **lua hoje** | 100+ | • Qual é a fase da lua hoje: 1 • Último dia da Lua Crescente de dezembro é hoje (16); veja o que esperar • Qual a fas... |
+| 95 | **白玉如** | 100+ | • 彰化五連霸議員宣誓就職生變數 涉詐領助理費案遭聲押禁見 • 國民黨彰化5連霸縣議員白玉如涉貪助理費 檢聲押禁見 • 快訊／彰化「5連霸」縣議員白玉如 遭搜索聲押！ |
+| 96 | **陳智菡** | 100+ | • 遭指索羅斯錢進個人帳戶沈伯洋斥誹謗 陳智菡貼判決書打臉 • 痛批陳智菡「程度有夠差」！沈伯洋談索羅斯基金會補助款：如果說錢進我個人帳戶「就是誹謗」！為什麼可以這樣亂說話？ • 民眾黨向北大調7700萬資料！沈伯洋親揭經費流向：早就辭職了 |
+| 97 | **紅包** | 5000+ | '紅包' 검색 급증 이슈입니다. |
+| 98 | **milet 演唱會** | 200+ | • milet首攻小巨蛋！亞巡壓軸獻台北 售票資訊一次看 • 日本全才女神milet首度攻蛋！ 明年4月登台北小巨蛋抽選、一般販售時間一次看- 娛樂 • milet亞巡台灣站2027年4月台北小巨蛋連唱兩天 票券採實名制登記抽選 |
+| 99 | **五月天電影** | 100+ | '五月天電影' 검색 급증 이슈입니다. |
+| 100 | **kingston flemings** | 100+ | • Hawks’ Kingston Flemings Hitting His Stride Amid Difficult Stretch • Kingston Flemings efficient in loss Monday • L... |
 
 
 ---
-*데이터 수집 일시: 2026-12-18 08:00:06 (KST)*
+*데이터 수집 일시: 2026-12-18 14:36:28 (KST)*
